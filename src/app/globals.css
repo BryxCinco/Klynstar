@@ -1,26 +1,180 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Klynstar design tokens — "soft 3D" system
+ * Palette: sand #E7DDC7 · tan #CDBB98 · sage #9AA57D · moss #66734B · forest #3C442C
+ * Depth comes from three things only: a top-light gradient, an inner highlight
+ * on the top edge, and a stacked shadow (contact + ambient). Keep them consistent.
+ */
+@theme {
+  --color-paper: #faf7f0;
+  --color-cream: #f3ecdd;
+  --color-sand: #e7ddc7;
+  --color-tan: #cdbb98;
+  --color-sage: #9aa57d;
+  --color-moss: #66734b;
+  --color-forest: #3c442c;
+  --color-forest-deep: #2a3120;
+  --color-ink: #262b1c;
+  --color-muted: #5f6452;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --radius-card: 0.875rem;
+
+  /* elevation */
+  --shadow-soft: 0 1px 2px rgb(60 68 44 / 0.06), 0 8px 24px -8px rgb(60 68 44 / 0.16);
+  --shadow-lift: 0 2px 4px rgb(60 68 44 / 0.08), 0 22px 44px -14px rgb(60 68 44 / 0.32);
+  --shadow-3d:
+    inset 0 1px 0 rgb(255 255 255 / 1),
+    0 0 0 1px rgb(60 68 44 / 0.11),
+    0 2px 0 rgb(60 68 44 / 0.08),
+    0 14px 24px -18px rgb(60 68 44 / 0.45);
+  --shadow-3d-hover:
+    inset 0 1px 0 rgb(255 255 255 / 1),
+    0 0 0 1px rgb(60 68 44 / 0.2),
+    0 4px 0 rgb(60 68 44 / 0.1),
+    0 22px 30px -18px rgb(60 68 44 / 0.5);
+  --shadow-inset: inset 0 2px 4px rgb(60 68 44 / 0.1), inset 0 0 0 1px rgb(60 68 44 / 0.12);
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-late: float 6s ease-in-out 1.5s infinite;
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    background:
+      radial-gradient(1200px 600px at 85% -10%, rgb(205 187 152 / 0.28), transparent 60%),
+      radial-gradient(900px 500px at -10% 30%, rgb(154 165 125 / 0.14), transparent 60%),
+      var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2.5px solid var(--color-moss);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+
+@utility container-k {
+  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+}
+
+/* ── Buttons: raised "key" with a solid base that presses down ── */
+@utility btn {
+  @apply relative inline-flex min-h-12 select-none whitespace-nowrap items-center justify-center gap-2 rounded-lg px-6 text-[15px] font-semibold transition-[transform,box-shadow,background-color] duration-150 active:translate-y-[3px] disabled:cursor-not-allowed disabled:opacity-60;
+}
+@utility btn-primary {
+  @apply btn text-paper;
+  background: linear-gradient(180deg, #56623f 0%, #3c442c 55%, #343b26 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.22),
+    inset 0 -1px 0 rgb(0 0 0 / 0.2),
+    0 4px 0 var(--color-forest-deep),
+    0 10px 18px -6px rgb(42 49 32 / 0.55);
+  &:hover { background: linear-gradient(180deg, #5f6c46 0%, #444d32 55%, #3a4229 100%); }
+  &:active {
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.18),
+      0 1px 0 var(--color-forest-deep),
+      0 4px 8px -4px rgb(42 49 32 / 0.5);
+  }
+}
+@utility btn-secondary {
+  @apply btn text-forest;
+  background: linear-gradient(180deg, #ffffff 0%, #f6f1e6 100%);
+  box-shadow:
+    inset 0 1px 0 #fff,
+    inset 0 0 0 1px rgb(60 68 44 / 0.14),
+    0 3px 0 rgb(60 68 44 / 0.16),
+    0 10px 18px -8px rgb(60 68 44 / 0.3);
+  &:hover { background: linear-gradient(180deg, #ffffff 0%, #efe7d6 100%); }
+  &:active { box-shadow: inset 0 0 0 1px rgb(60 68 44 / 0.16), 0 0 0 rgb(60 68 44 / 0.16), 0 4px 8px -4px rgb(60 68 44 / 0.3); }
+}
+@utility btn-sage {
+  @apply btn text-forest;
+  background: linear-gradient(180deg, #c9d0b2 0%, #aab38f 100%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.6), 0 3px 0 #7f8a62, 0 10px 18px -8px rgb(60 68 44 / 0.35);
+  &:active { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.5), 0 0 0 #7f8a62; }
+}
+@utility btn-light {
+  @apply btn text-forest;
+  background: linear-gradient(180deg, #fffdf8 0%, #e9dfc8 100%);
+  box-shadow: inset 0 1px 0 #fff, 0 3px 0 #b9a77f, 0 12px 20px -8px rgb(0 0 0 / 0.45);
+  &:active { box-shadow: inset 0 1px 0 #fff, 0 0 0 #b9a77f; }
+}
+@utility btn-ghost-dark {
+  @apply btn text-paper;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.12), rgb(255 255 255 / 0.04));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), inset 0 0 0 1px rgb(255 255 255 / 0.16), 0 3px 0 rgb(0 0 0 / 0.25);
+  &:active { box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16); }
+}
+
+@utility eyebrow {
+  @apply inline-flex items-center gap-2 rounded-md px-3 py-1.5 text-[12px] font-bold uppercase tracking-[0.12em] text-moss;
+  background: linear-gradient(180deg, #fffdf8, #ece3cf);
+  box-shadow: inset 0 1px 0 #fff, 0 0 0 1px rgb(60 68 44 / 0.08), 0 6px 14px -8px rgb(60 68 44 / 0.35);
+}
+
+/* ── Surfaces ── */
+@utility card-3d {
+  @apply rounded-[var(--radius-card)];
+  background: linear-gradient(180deg, #ffffff 0%, #fbf8f1 60%, #f5efe2 100%);
+  box-shadow: var(--shadow-3d);
+}
+@utility card {
+  @apply card-3d;
+}
+@utility lift {
+  @apply transition-[transform,box-shadow] duration-300 ease-out;
+  @media (hover: hover) {
+    &:hover {
+      transform: perspective(900px) translateY(-4px);
+      box-shadow: var(--shadow-3d-hover);
+    }
+  }
+}
+/* Studio pedestal for product photos: spotlight + floor shadow */
+@utility pedestal {
+  background: #ffffff;
+  box-shadow: inset 0 0 0 1px rgb(60 68 44 / 0.08);
+}
+@utility panel-dark {
+  background:
+    radial-gradient(120% 80% at 0% 0%, rgb(154 165 125 / 0.25), transparent 55%),
+    linear-gradient(160deg, #46503a 0%, #3c442c 45%, #2a3120 100%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12), 0 30px 60px -30px rgb(42 49 32 / 0.7);
+}
+
+/* ── Forms: recessed ── */
+@utility field {
+  @apply min-h-12 w-full rounded-lg px-4 text-[15px] text-ink transition-shadow placeholder:text-muted/70 focus:outline-none;
+  background: linear-gradient(180deg, #f4efe4 0%, #ffffff 40%);
+  box-shadow: var(--shadow-inset);
+  &:focus { box-shadow: inset 0 2px 4px rgb(60 68 44 / 0.08), 0 0 0 2px var(--color-moss), 0 0 0 6px rgb(154 165 125 / 0.3); }
+}
+@utility label {
+  @apply mb-1.5 block text-sm font-semibold text-forest;
+}
+@utility display-title {
+  @apply font-display tracking-[-0.02em] text-forest;
+}
+/* Engraved text-shadow for large display type on light backgrounds */
+@utility emboss {
+  text-shadow: 0 1px 0 rgb(255 255 255 / 0.9), 0 2px 1px rgb(60 68 44 / 0.08);
 }
