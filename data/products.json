@@ -1,0 +1,1531 @@
+[
+  {
+    "id": "heavy-duty-nylon-broom",
+    "name": "Heavy Duty Nylon Broom",
+    "category": "brooms-dustpans",
+    "sizes": [
+      "30in steel handle"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Red",
+      "Yellow"
+    ],
+    "unit": "pc",
+    "description": "Matibay na nylon broom na may 30-inch steel handle. Built for daily commercial sweeping — hallways, lobbies, warehouses.",
+    "image": "/images/products/p01_00.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "ordinary-nylon-broom",
+    "name": "Ordinary Nylon Broom",
+    "category": "brooms-dustpans",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Everyday nylon broom for homes, stores and small offices. Light, easy to use, sulit.",
+    "image": "/images/products/p01_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "ordinary-dustpan",
+    "name": "Ordinary Dustpan",
+    "category": "brooms-dustpans",
+    "sizes": [],
+    "colors": [
+      "Black"
+    ],
+    "unit": "pc",
+    "description": "Basic black dustpan with long handle — a staple in every cleaning kit.",
+    "image": "/images/products/p01_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "colored-dustpan-large",
+    "name": "Colored Dustpan (Large)",
+    "category": "brooms-dustpans",
+    "sizes": [
+      "Large"
+    ],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Large-capacity colored dustpan. Great for color-coding cleaning zones.",
+    "image": "/images/products/p01_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "nylon-broom-dustpan-set-hd",
+    "name": "Nylon Broom & Dustpan Set HD",
+    "category": "brooms-dustpans",
+    "sizes": [],
+    "colors": [],
+    "unit": "set",
+    "description": "Heavy-duty nylon broom paired with a matching dustpan. Ready-to-use set for janitorial teams.",
+    "image": "/images/products/p01_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "nylon-cobweb-broom",
+    "name": "Nylon Cobweb Broom",
+    "category": "brooms-dustpans",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Round-head cobweb broom para sa ceilings, corners and high walls.",
+    "image": "/images/products/p01_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "plastic-dustpan-with-broom-set",
+    "name": "Plastic Dustpan with Broom Set",
+    "category": "brooms-dustpans",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "set",
+    "description": "Compact plastic broom and dustpan set — perfect for counters, desks and small spaces.",
+    "image": "/images/products/p02_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "folding-standing-broom-dustpan-set",
+    "name": "Folding Standing Broom & Dustpan Set",
+    "category": "brooms-dustpans",
+    "sizes": [
+      "Rotatable"
+    ],
+    "colors": [],
+    "unit": "set",
+    "description": "Rotatable, foldable standing set. No more yuko — sweep and collect while standing.",
+    "image": "/images/products/p02_02.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "upright-dustpan-with-plastic-broom-set",
+    "name": "Upright Dustpan with Plastic Broom Set",
+    "category": "brooms-dustpans",
+    "sizes": [],
+    "colors": [
+      "Black"
+    ],
+    "unit": "set",
+    "description": "Upright lobby-style dustpan with plastic broom. Ideal for malls, restaurants and hotels.",
+    "image": "/images/products/p02_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "upright-dustpan-heavy-duty",
+    "name": "Upright Dustpan Heavy Duty",
+    "category": "brooms-dustpans",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Heavy-duty upright dustpan with long handle for high-traffic commercial areas.",
+    "image": "/images/products/p02_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "soft-broom-big",
+    "name": "Soft Broom (Big)",
+    "category": "brooms-dustpans",
+    "sizes": [
+      "Big"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Traditional soft broom (walis tambo) for fine dust on tiles and wooden floors.",
+    "image": "/images/products/p02_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "stick-broom",
+    "name": "Stick Broom",
+    "category": "brooms-dustpans",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Classic walis tingting for outdoor areas, garden, parking and driveways.",
+    "image": "/images/products/p02_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "cotton-mop-head-colored-400g",
+    "name": "Cotton Mop Head (Colored) 400g",
+    "category": "mops-handles",
+    "sizes": [
+      "400g"
+    ],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Absorbent colored cotton mop head. Color-code by area — kitchen, CR, lobby.",
+    "image": "/images/products/p03_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "cotton-mop-head-white-400g",
+    "name": "Cotton Mop Head (White) 400g",
+    "category": "mops-handles",
+    "sizes": [
+      "400g"
+    ],
+    "colors": [
+      "White"
+    ],
+    "unit": "pc",
+    "description": "Classic white cotton mop head, highly absorbent for wet mopping.",
+    "image": "/images/products/p03_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "loop-end-universal-mop-head-colored",
+    "name": "Loop-End Universal Mop Head (Colored)",
+    "category": "mops-handles",
+    "sizes": [
+      "300g",
+      "400g",
+      "500g"
+    ],
+    "colors": [
+      "Green/White",
+      "Blue/White",
+      "Red/White"
+    ],
+    "unit": "pc",
+    "description": "Looped ends resist fraying and last longer. Fits most universal clip-type handles.",
+    "image": "/images/products/p03_04.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "loop-end-universal-mop-head-white",
+    "name": "Loop-End Universal Mop Head (White)",
+    "category": "mops-handles",
+    "sizes": [
+      "400g",
+      "500g"
+    ],
+    "colors": [
+      "White"
+    ],
+    "unit": "pc",
+    "description": "White loop-end mop head — durable, launderable, fits universal handles.",
+    "image": "/images/products/p03_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "aluminum-mop-handle-screw-type-5ft",
+    "name": "Aluminum Mop Handle (Screw Type) 5ft",
+    "category": "mops-handles",
+    "sizes": [
+      "5 ft"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Lightweight aluminum screw-type mop handle, 5 feet.",
+    "image": "/images/products/p03_07.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "aluminum-mop-handle-colored-hd-clip-type-5ft",
+    "name": "Aluminum Mop Handle, Colored (HD Clip Type) 5ft",
+    "category": "mops-handles",
+    "sizes": [
+      "5 ft"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Green",
+      "Yellow",
+      "Black"
+    ],
+    "unit": "pc",
+    "description": "Heavy-duty clip-type aluminum handle in assorted colors — quick mop head changes.",
+    "image": "/images/products/p03_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "aluminum-mop-handle-heavy-duty-clip-type-5ft",
+    "name": "Aluminum Mop Handle Heavy Duty (Clip Type) 5ft",
+    "category": "mops-handles",
+    "sizes": [
+      "5 ft"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Green",
+      "Yellow"
+    ],
+    "unit": "pc",
+    "description": "Extra-sturdy heavy-duty aluminum clip handle for daily commercial mopping.",
+    "image": "/images/products/p03_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "wooden-mop-handle-5ft",
+    "name": "Wooden Mop Handle 5ft",
+    "category": "mops-handles",
+    "sizes": [
+      "5 ft"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Sturdy wooden mop handle with clip, 5 feet. Budget-friendly and reliable.",
+    "image": "/images/products/p04_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "dust-mop-with-aluminum-handle",
+    "name": "Dust Mop with Aluminum Handle",
+    "category": "mops-handles",
+    "sizes": [
+      "24in",
+      "36in"
+    ],
+    "colors": [],
+    "unit": "set",
+    "description": "Wide dust mop for sweeping large floors fast.",
+    "image": "/images/products/p04_06.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "dust-mop-refill-head",
+    "name": "Dust Mop Refill Head",
+    "category": "mops-handles",
+    "sizes": [
+      "24in",
+      "36in"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Replacement head for 24-inch and 36-inch dust mops.",
+    "image": "/images/products/p04_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "chenille-miracle-mop-aluminum-handle-set",
+    "name": "Chenille Miracle Mop (Aluminum Handle Set)",
+    "category": "mops-handles",
+    "sizes": [],
+    "colors": [],
+    "unit": "set",
+    "description": "Chenille flat mop with aluminum handle. Grabs dust and hair easily.",
+    "image": "/images/products/p04_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "chenille-refill-cloth",
+    "name": "Chenille Refill Cloth",
+    "category": "mops-handles",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Replacement chenille cloth for the Chenille Miracle Mop.",
+    "image": "/images/products/p04_07.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "microfiber-miracle-mop-aluminum-handle-set",
+    "name": "Microfiber Miracle Mop (Aluminum Handle Set)",
+    "category": "mops-handles",
+    "sizes": [],
+    "colors": [],
+    "unit": "set",
+    "description": "Microfiber flat mop with aluminum handle — streak-free cleaning on tiles and vinyl.",
+    "image": "/images/products/p04_09.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "microfiber-miracle-refill-cloth",
+    "name": "Microfiber Miracle Refill Cloth",
+    "category": "mops-handles",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Replacement microfiber cloth for the Microfiber Miracle Mop.",
+    "image": "/images/products/p04_08.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "microfiber-dust-mop-20in",
+    "name": "Microfiber Dust Mop 20\"",
+    "category": "mops-handles",
+    "sizes": [
+      "20in"
+    ],
+    "colors": [],
+    "unit": "set",
+    "description": "20-inch microfiber dust mop with aluminum frame and handle.",
+    "image": "/images/products/p04_10.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "microfiber-dust-mop-refill-cloth-20in",
+    "name": "Microfiber Dust Mop Refill Cloth 20\"",
+    "category": "mops-handles",
+    "sizes": [
+      "20in"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Replacement 20-inch microfiber refill cloth.",
+    "image": "/images/products/p04_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "flat-mop-no-wash-wet-dry",
+    "name": "Flat Mop No-Wash (Wet & Dry)",
+    "category": "mops-handles",
+    "sizes": [],
+    "colors": [],
+    "unit": "set",
+    "description": "Self-wringing flat mop with bucket — no hand washing needed. Wet or dry use.",
+    "image": "/images/products/p04_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "rotation-mop",
+    "name": "Rotation Mop",
+    "category": "mops-handles",
+    "sizes": [],
+    "colors": [],
+    "unit": "set",
+    "description": "Spin mop with bucket for fast, hands-free wringing. Refill heads available.",
+    "image": "/images/products/p11_07.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "magic-mop",
+    "name": "Magic Mop",
+    "category": "mops-handles",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Easy-squeeze sponge mop, great for CRs, kitchens and small offices.",
+    "image": "/images/products/p05_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "tornado-mop",
+    "name": "Tornado Mop",
+    "category": "mops-handles",
+    "sizes": [],
+    "colors": [],
+    "unit": "set",
+    "description": "Tornado spin mop with bucket — practical and space-saving.",
+    "image": "/images/products/p11_07.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "floor-squeegee-22in-colored-fiberglass",
+    "name": "Floor Squeegee 22\" (Colored Fiberglass)",
+    "category": "squeegees-poles",
+    "sizes": [
+      "22in"
+    ],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Colored fiberglass floor squeegee for pushing water off tiles, kitchens and CRs.",
+    "image": "/images/products/p05_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "floor-squeegee-30in-aluminum-handle",
+    "name": "Floor Squeegee 30\" (Aluminum Handle)",
+    "category": "squeegees-poles",
+    "sizes": [
+      "30in"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Wide 30-inch floor squeegee with aluminum handle for big wet areas.",
+    "image": "/images/products/p05_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "extension-pole-hd-aluminum",
+    "name": "Extension Pole HD (Aluminum)",
+    "category": "squeegees-poles",
+    "sizes": [
+      "13 ft",
+      "20 ft"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Heavy-duty telescopic aluminum pole for high windows and ceilings.",
+    "image": "/images/products/p05_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "window-squeegee-with-foam-10in",
+    "name": "Window Squeegee with Foam 10\"",
+    "category": "squeegees-poles",
+    "sizes": [
+      "10in"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Two-in-one window squeegee with foam washer side.",
+    "image": "/images/products/p05_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "stainless-steel-window-squeegee",
+    "name": "Stainless Steel Window Squeegee",
+    "category": "squeegees-poles",
+    "sizes": [
+      "12in",
+      "14in",
+      "18in"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Professional stainless steel window squeegee for streak-free glass.",
+    "image": "/images/products/p05_07.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "window-squeegee-10in",
+    "name": "Window Squeegee 10\"",
+    "category": "squeegees-poles",
+    "sizes": [
+      "10in"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Compact 10-inch window squeegee for glass doors and mirrors.",
+    "image": "/images/products/p05_08.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "window-squeegee-with-washer",
+    "name": "Window Squeegee with Washer",
+    "category": "squeegees-poles",
+    "sizes": [],
+    "colors": [],
+    "unit": "set",
+    "description": "Squeegee plus strip washer set for glass doors and storefronts.",
+    "image": "/images/products/p05_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "heavy-duty-cotton-duster",
+    "name": "Heavy Duty Cotton Duster",
+    "category": "cloths-dusters",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Heavy-duty cotton duster for shelves, furniture and display areas.",
+    "image": "/images/products/p06_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "local-cotton-duster",
+    "name": "Local Cotton Duster",
+    "category": "cloths-dusters",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Affordable cotton duster for everyday dusting.",
+    "image": "/images/products/p06_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "feather-duster",
+    "name": "Feather Duster",
+    "category": "cloths-dusters",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Classic feather duster for delicate surfaces.",
+    "image": "/images/products/p06_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "rubber-gloves",
+    "name": "Rubber Gloves",
+    "category": "gloves-ppe",
+    "sizes": [],
+    "colors": [
+      "Orange",
+      "Yellow"
+    ],
+    "unit": "pair",
+    "description": "Household rubber gloves for washing and cleaning.",
+    "image": "/images/products/p06_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "industrial-gloves",
+    "name": "Industrial Gloves",
+    "category": "gloves-ppe",
+    "sizes": [],
+    "colors": [
+      "Black"
+    ],
+    "unit": "pair",
+    "description": "Thick industrial gloves for heavy cleaning and chemical handling.",
+    "image": "/images/products/p06_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "cotton-knitted-gloves-dotted",
+    "name": "Cotton Knitted Gloves (Dotted)",
+    "category": "gloves-ppe",
+    "sizes": [],
+    "colors": [],
+    "unit": "pair",
+    "description": "Knitted cotton gloves with anti-slip dots for better grip.",
+    "image": "/images/products/p06_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "knitted-cotton-gloves",
+    "name": "Knitted Cotton Gloves",
+    "category": "gloves-ppe",
+    "sizes": [],
+    "colors": [],
+    "unit": "pair",
+    "description": "Basic knitted cotton gloves for general handling.",
+    "image": "/images/products/p06_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "spray-bottle-500ml-round",
+    "name": "Spray Bottle 500ml (Round)",
+    "category": "pails-dispensers",
+    "sizes": [
+      "500ml"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Refillable round trigger spray bottle for cleaners and disinfectants.",
+    "image": "/images/products/p07_04.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "spray-bottle-500ml-colored-trigger",
+    "name": "Spray Bottle 500ml (Colored Trigger)",
+    "category": "pails-dispensers",
+    "sizes": [
+      "500ml"
+    ],
+    "colors": [
+      "Red",
+      "Green"
+    ],
+    "unit": "pc",
+    "description": "Clear refillable spray bottle with colored trigger — color-code your solutions.",
+    "image": "/images/products/p07_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "hand-soap-dispenser-1l",
+    "name": "Hand Soap Dispenser 1L",
+    "category": "pails-dispensers",
+    "sizes": [
+      "1 L"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "1-liter pump bottle for liquid hand soap and alcohol.",
+    "image": "/images/products/p07_08.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "penguin-steel-wool-per-ream",
+    "name": "Penguin Steel Wool (Per Ream)",
+    "category": "cloths-dusters",
+    "sizes": [
+      "Per ream"
+    ],
+    "colors": [],
+    "unit": "ream",
+    "description": "Penguin steel wool for tough scouring on pots and grills.",
+    "image": "/images/products/p07_07.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "steel-wool-round-per-dozen",
+    "name": "Steel Wool Round (Per Dozen)",
+    "category": "cloths-dusters",
+    "sizes": [
+      "Per dozen"
+    ],
+    "colors": [],
+    "unit": "dozen",
+    "description": "Round stainless steel wool scrubbers, sold per dozen.",
+    "image": "/images/products/p07_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "rubber-force-cup-plunger-wood-handle",
+    "name": "Rubber Force Cup Plunger (Wood Handle)",
+    "category": "brushes-plungers",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Durable rubber force cup plunger with wood handle for sinks and drains.",
+    "image": "/images/products/p07_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "toilet-bowl-plunger-hd-plastic-handle",
+    "name": "Toilet Bowl Plunger HD (Plastic Handle)",
+    "category": "brushes-plungers",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Heavy-duty toilet plunger with plastic handle.",
+    "image": "/images/products/p07_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "toilet-brush-with-holder",
+    "name": "Toilet Brush with Holder",
+    "category": "brushes-plungers",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "set",
+    "description": "Toilet brush with matching holder — neat and hygienic.",
+    "image": "/images/products/p07_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "ordinary-toilet-brush-square-plastic-handle",
+    "name": "Ordinary Toilet Brush (Square Plastic Handle)",
+    "category": "brushes-plungers",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Basic toilet brush with square plastic handle.",
+    "image": "/images/products/p08_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "ordinary-toilet-brush-wood-handle",
+    "name": "Ordinary Toilet Brush (Wood Handle)",
+    "category": "brushes-plungers",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Basic toilet brush with wood handle.",
+    "image": "/images/products/p08_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "heavy-duty-hand-brush-1in-thick",
+    "name": "Heavy Duty Hand Brush (1in Thick)",
+    "category": "brushes-plungers",
+    "sizes": [
+      "With handle",
+      "Without handle"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "1-inch thick heavy-duty hand brush for scrubbing tiles and grout.",
+    "image": "/images/products/p08_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "ordinary-hand-brush-big",
+    "name": "Ordinary Hand Brush (Big)",
+    "category": "brushes-plungers",
+    "sizes": [
+      "Big"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Handy scrub brush for laundry, floors and everyday scrubbing.",
+    "image": "/images/products/p08_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "ordinary-hand-brush-small",
+    "name": "Ordinary Hand Brush (Small)",
+    "category": "brushes-plungers",
+    "sizes": [
+      "Small"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Small scrub brush for detailed cleaning.",
+    "image": "/images/products/p08_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "heavy-duty-push-brush",
+    "name": "Heavy Duty Push Brush",
+    "category": "brushes-plungers",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Heavy-duty push brush for scrubbing floors, driveways and wet areas.",
+    "image": "/images/products/p08_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "ordinary-push-brush",
+    "name": "Ordinary Push Brush",
+    "category": "brushes-plungers",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Everyday push brush in assorted colors.",
+    "image": "/images/products/p08_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "franella-cloth",
+    "name": "Franella Cloth",
+    "category": "cloths-dusters",
+    "sizes": [
+      "Cut 15 x 18in",
+      "Per yard"
+    ],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Soft franella for wiping, polishing and dusting.",
+    "image": "/images/products/p09_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "microfiber-cloth-40-x-40cm",
+    "name": "Microfiber Cloth 40 x 40cm",
+    "category": "cloths-dusters",
+    "sizes": [
+      "40 x 40cm"
+    ],
+    "colors": [
+      "Red",
+      "Green",
+      "Blue",
+      "Yellow",
+      "Orange",
+      "Gray",
+      "Royal Blue",
+      "White"
+    ],
+    "unit": "pc",
+    "description": "Lint-free microfiber cloth in 8 colors — perfect for color-coded cleaning.",
+    "image": "/images/products/p09_10.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "3m-microfiber-cloth",
+    "name": "3M Microfiber Cloth",
+    "category": "cloths-dusters",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Premium 3M microfiber for glass, stainless and electronics.",
+    "image": "/images/products/p09_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "round-rugs-colored-per-bundle",
+    "name": "Round Rugs Colored (Per Bundle)",
+    "category": "cloths-dusters",
+    "sizes": [
+      "Per bundle"
+    ],
+    "colors": [
+      "Colored"
+    ],
+    "unit": "bundle",
+    "description": "Colored round cloth rugs (basahan), sold per bundle.",
+    "image": "/images/products/p09_08.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "round-rugs-white-per-bundle",
+    "name": "Round Rugs White (Per Bundle)",
+    "category": "cloths-dusters",
+    "sizes": [
+      "Per bundle"
+    ],
+    "colors": [
+      "White"
+    ],
+    "unit": "bundle",
+    "description": "White round cloth rugs (basahan), sold per bundle.",
+    "image": "/images/products/p09_07.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "chamois",
+    "name": "Chamois",
+    "category": "cloths-dusters",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Super-absorbent chamois for cars, glass and fine surfaces.",
+    "image": "/images/products/p09_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "cotton-doormat",
+    "name": "Cotton Doormat",
+    "category": "cloths-dusters",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Absorbent cotton doormat for entrances and CRs.",
+    "image": "/images/products/p09_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "orocan-pail",
+    "name": "Orocan Pail",
+    "category": "pails-dispensers",
+    "sizes": [
+      "10L",
+      "12L",
+      "14L",
+      "24L"
+    ],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Durable Orocan plastic pail in multiple sizes.",
+    "image": "/images/products/p09_09.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "plastic-pail-timba-black",
+    "name": "Plastic Pail / Timba (Black)",
+    "category": "pails-dispensers",
+    "sizes": [],
+    "colors": [
+      "Black"
+    ],
+    "unit": "pc",
+    "description": "Heavy black plastic pail (timba) for general use.",
+    "image": "/images/products/p09_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "dipper-tabo",
+    "name": "Dipper (Tabo)",
+    "category": "pails-dispensers",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Plastic dipper for CRs and wash areas.",
+    "image": "/images/products/p10_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "floor-maintenance-pads-16in",
+    "name": "Floor Maintenance Pads 16\"",
+    "category": "floor-care",
+    "sizes": [
+      "16in"
+    ],
+    "colors": [
+      "Black (Stripping)",
+      "Green (Scrubbing)",
+      "Red (Buffing)",
+      "White (Polishing)"
+    ],
+    "unit": "pc",
+    "description": "Floor machine pads for stripping, scrubbing, buffing and polishing.",
+    "image": "/images/products/p10_00.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "3m-floor-pads",
+    "name": "3M Floor Pads",
+    "category": "floor-care",
+    "sizes": [
+      "16in",
+      "20in"
+    ],
+    "colors": [
+      "Black (Stripping)",
+      "Green (Scrubbing)",
+      "Red (Buffing)",
+      "White (Polishing)"
+    ],
+    "unit": "pc",
+    "description": "Genuine 3M floor pads — longer-lasting performance for pro floor care.",
+    "image": "/images/products/p10_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "pad-holder-16in",
+    "name": "Pad Holder 16\"",
+    "category": "floor-care",
+    "sizes": [
+      "16in"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Pad driver/holder for 16-inch floor machines.",
+    "image": "/images/products/p10_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "polisher-nylon-brush-16in",
+    "name": "Polisher Nylon Brush 16\"",
+    "category": "floor-care",
+    "sizes": [
+      "16in"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Nylon scrub brush for 16-inch polisher machines.",
+    "image": "/images/products/p10_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "metal-bracket",
+    "name": "Metal Bracket",
+    "category": "floor-care",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Metal clutch plate/bracket for floor machine brushes and pad holders.",
+    "image": "/images/products/p10_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "spatula-wood-handle",
+    "name": "Spatula (Wood Handle)",
+    "category": "floor-care",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Scraper with wood handle for gum, wax build-up and stubborn dirt.",
+    "image": "/images/products/p10_09.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "spatula-heavy-duty",
+    "name": "Spatula Heavy Duty",
+    "category": "floor-care",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Heavy-duty scraper for tough removal jobs.",
+    "image": "/images/products/p10_10.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "scouring-pad-10pcs-bundle",
+    "name": "Scouring Pad (10pcs/Bundle)",
+    "category": "cloths-dusters",
+    "sizes": [
+      "10 pcs/bundle"
+    ],
+    "colors": [],
+    "unit": "bundle",
+    "description": "Green scouring pads for dishwashing and kitchen cleaning.",
+    "image": "/images/products/p11_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "3m-scotch-brite-105",
+    "name": "3M Scotch-Brite 105",
+    "category": "cloths-dusters",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "3M Scotch-Brite 105 general-purpose scouring pad.",
+    "image": "/images/products/p11_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "3m-scotch-brite-with-foam-2-in-1",
+    "name": "3M Scotch-Brite with Foam 2-in-1",
+    "category": "cloths-dusters",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Sponge plus scouring pad in one — 3M quality.",
+    "image": "/images/products/p11_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "janitorial-belt-bag",
+    "name": "Janitorial Belt Bag",
+    "category": "gloves-ppe",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Utility belt bag to keep spray bottles and tools on hand.",
+    "image": "/images/products/p11_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "rubber-boots",
+    "name": "Rubber Boots",
+    "category": "gloves-ppe",
+    "sizes": [],
+    "colors": [
+      "Black"
+    ],
+    "unit": "pair",
+    "description": "Waterproof rubber boots for wet-area cleaning crews.",
+    "image": "/images/products/p11_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "wet-floor-sign-a-type",
+    "name": "Wet Floor Sign A-Type",
+    "category": "janitorial-equipment",
+    "sizes": [],
+    "colors": [
+      "Yellow"
+    ],
+    "unit": "pc",
+    "description": "A-type caution sign: Wet Floor / Cleaning in Progress.",
+    "image": "/images/products/p11_00.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "wet-floor-sign-cone-type",
+    "name": "Wet Floor Sign Cone Type",
+    "category": "janitorial-equipment",
+    "sizes": [
+      "28 x 28 x 95cm",
+      "32 x 32 x 117cm"
+    ],
+    "colors": [
+      "Yellow"
+    ],
+    "unit": "pc",
+    "description": "Tall cone-type caution sign, highly visible.",
+    "image": "/images/products/p11_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "mop-squeezer-36l",
+    "name": "Mop Squeezer 36L",
+    "category": "janitorial-equipment",
+    "sizes": [
+      "36L"
+    ],
+    "colors": [
+      "Yellow"
+    ],
+    "unit": "set",
+    "description": "Mop bucket with down-press wringer and wheels — 36-liter capacity.",
+    "image": "/images/products/p12_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "mop-squeezer-rubbermaid",
+    "name": "Mop Squeezer (Rubbermaid)",
+    "category": "janitorial-equipment",
+    "sizes": [],
+    "colors": [
+      "Yellow"
+    ],
+    "unit": "set",
+    "description": "Rubbermaid commercial mop bucket and wringer.",
+    "image": "/images/products/p12_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "janitorial-cart-with-vinyl-bag",
+    "name": "Janitorial Cart with Vinyl Bag",
+    "category": "janitorial-equipment",
+    "sizes": [],
+    "colors": [],
+    "unit": "set",
+    "description": "All-in-one janitorial cart with vinyl bag — for hotels, malls, hospitals.",
+    "image": "/images/products/p12_02.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "trash-bags-black-100s-pack",
+    "name": "Trash Bags Black (100s/Pack)",
+    "category": "trash-bins",
+    "sizes": [
+      "S 18x20in",
+      "M 22x24in",
+      "L 26x32in",
+      "XL 30x37in",
+      "XXL 37x40in"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "unit": "pack",
+    "description": "Black trash bags, 100 pcs per pack. Five sizes.",
+    "image": "/images/products/p12_03.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "trash-bags-clear-colored-100s-pack",
+    "name": "Trash Bags Clear / Colored (100s/Pack)",
+    "category": "trash-bins",
+    "sizes": [
+      "S 18x20in",
+      "M 22x24in",
+      "L 26x32in",
+      "XL 30x37in",
+      "XXL 37x40in"
+    ],
+    "colors": [
+      "Clear",
+      "Colored"
+    ],
+    "unit": "pack",
+    "description": "Clear or colored trash bags for waste segregation, 100 pcs per pack.",
+    "image": "/images/products/p12_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "oval-trash-bin",
+    "name": "Oval Trash Bin",
+    "category": "trash-bins",
+    "sizes": [],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Oval plastic trash bin for offices and homes.",
+    "image": "/images/products/p12_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "garbage-bin-with-wheels",
+    "name": "Garbage Bin with Wheels",
+    "category": "trash-bins",
+    "sizes": [
+      "120L",
+      "240L"
+    ],
+    "colors": [
+      "Assorted"
+    ],
+    "unit": "pc",
+    "description": "Large wheeled garbage bin for buildings and outdoor collection.",
+    "image": "/images/products/p13_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "garbage-bin-50l",
+    "name": "Garbage Bin 50L",
+    "category": "trash-bins",
+    "sizes": [
+      "50L"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "50-liter swing-lid garbage bin.",
+    "image": "/images/products/p13_01.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "garbage-bin-8l-15l-25l",
+    "name": "Garbage Bin (8L / 15L / 25L)",
+    "category": "trash-bins",
+    "sizes": [
+      "8L",
+      "15L",
+      "25L"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Swing-lid garbage bins in three compact sizes.",
+    "image": "/images/products/p13_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "stainless-step-bin",
+    "name": "Stainless Step Bin",
+    "category": "trash-bins",
+    "sizes": [
+      "5L",
+      "8L",
+      "10L",
+      "12L",
+      "20L",
+      "30L"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Stainless steel pedal bin — sleek for lobbies, clinics and kitchens.",
+    "image": "/images/products/p13_03.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "waste-container-bin",
+    "name": "Waste Container Bin",
+    "category": "trash-bins",
+    "sizes": [
+      "660L",
+      "1100L"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Commercial wheeled waste container for condos, malls and factories.",
+    "image": "/images/products/p13_04.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "segregation-bin-hooded",
+    "name": "Segregation Bin (Hooded)",
+    "category": "trash-bins",
+    "sizes": [],
+    "colors": [
+      "Blue",
+      "Green",
+      "Red",
+      "Yellow"
+    ],
+    "unit": "set",
+    "description": "Hooded segregation bins for biodegradable, recyclable and residual waste.",
+    "image": "/images/products/p13_07.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "tissue-roll-48-rolls-case",
+    "name": "Tissue Roll (48 rolls/case)",
+    "category": "tissue-paper",
+    "sizes": [
+      "48 rolls/case"
+    ],
+    "colors": [],
+    "unit": "case",
+    "description": "Bathroom tissue, 48 rolls per case.",
+    "image": "/images/products/p13_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "jumbo-tissue-roll-12-rolls-box",
+    "name": "Jumbo Tissue Roll (12 rolls/box)",
+    "category": "tissue-paper",
+    "sizes": [
+      "12 rolls/box"
+    ],
+    "colors": [],
+    "unit": "box",
+    "description": "Jumbo roll tissue for commercial dispensers.",
+    "image": "/images/products/p13_05.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "hand-roll-tissue-6-rolls-box",
+    "name": "Hand Roll Tissue (6 rolls/box)",
+    "category": "tissue-paper",
+    "sizes": [
+      "6 rolls/box"
+    ],
+    "colors": [],
+    "unit": "box",
+    "description": "Hand towel rolls for washroom dispensers.",
+    "image": "/images/products/p13_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "interfolded-paper-towel-30-box",
+    "name": "Interfolded Paper Towel (30/box)",
+    "category": "tissue-paper",
+    "sizes": [
+      "30 packs/box"
+    ],
+    "colors": [],
+    "unit": "box",
+    "description": "Interfolded paper towels for washrooms and pantries.",
+    "image": "/images/products/p13_05.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "pushcart-platform",
+    "name": "Pushcart Platform",
+    "category": "janitorial-equipment",
+    "sizes": [
+      "150kg capacity",
+      "300kg capacity"
+    ],
+    "colors": [],
+    "unit": "pc",
+    "description": "Flatform pushcart for moving supplies and heavy loads.",
+    "image": "/images/products/p13_06.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "victor-polisher-machine-16in",
+    "name": "Victor Polisher Machine 16\"",
+    "category": "machines-mats",
+    "sizes": [
+      "16in"
+    ],
+    "colors": [],
+    "unit": "unit",
+    "description": "16-inch floor polisher machine for scrubbing and buffing.",
+    "image": "/images/products/p14_01.jpg",
+    "in_stock": true,
+    "featured": true
+  },
+  {
+    "id": "ridgid-wet-dry-vacuum-cleaner",
+    "name": "Ridgid Wet & Dry Vacuum Cleaner",
+    "category": "machines-mats",
+    "sizes": [
+      "6 gal",
+      "12 gal"
+    ],
+    "colors": [],
+    "unit": "unit",
+    "description": "Ridgid wet & dry vacuum — sucks up water, dust and debris.",
+    "image": "/images/products/p14_00.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "floor-matting",
+    "name": "Floor Matting",
+    "category": "machines-mats",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Entrance floor matting to trap dirt at the door. Sizes as per request.",
+    "image": "/images/products/p14_02.jpg",
+    "in_stock": true,
+    "featured": false
+  },
+  {
+    "id": "wet-area-rubber-mat",
+    "name": "Wet Area Rubber Mat",
+    "category": "machines-mats",
+    "sizes": [],
+    "colors": [],
+    "unit": "pc",
+    "description": "Anti-slip rubber mat for kitchens, CRs and wet areas.",
+    "image": "/images/products/p14_03.jpg",
+    "in_stock": true,
+    "featured": false
+  }
+]

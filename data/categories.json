@@ -1,0 +1,14 @@
+[
+  { "id": "brooms-dustpans", "name": "Brooms & Dustpans", "blurb": "Nylon, soft and stick brooms, dustpans and sets." },
+  { "id": "mops-handles", "name": "Mops & Handles", "blurb": "Cotton and loop-end mop heads, dust mops, refills and handles." },
+  { "id": "squeegees-poles", "name": "Squeegees & Poles", "blurb": "Floor and window squeegees, extension poles." },
+  { "id": "brushes-plungers", "name": "Brushes & Plungers", "blurb": "Toilet, hand and push brushes, plungers." },
+  { "id": "cloths-dusters", "name": "Cloths & Dusters", "blurb": "Microfiber, franella, rugs, chamois and dusters." },
+  { "id": "gloves-ppe", "name": "Gloves & PPE", "blurb": "Rubber, industrial and knitted gloves, rubber boots." },
+  { "id": "floor-care", "name": "Floor Care & Pads", "blurb": "Stripping, scrubbing, buffing and polishing pads, holders." },
+  { "id": "pails-dispensers", "name": "Pails, Bottles & Dispensers", "blurb": "Pails, dippers, spray bottles, soap dispensers." },
+  { "id": "janitorial-equipment", "name": "Janitorial Equipment", "blurb": "Carts, mop squeezers, safety signs, pushcarts." },
+  { "id": "trash-bins", "name": "Trash Bags & Bins", "blurb": "Trash bags, step bins, wheeled bins, segregation bins." },
+  { "id": "tissue-paper", "name": "Tissue & Paper", "blurb": "Bathroom, jumbo, hand roll tissue and paper towels." },
+  { "id": "machines-mats", "name": "Machines & Matting", "blurb": "Floor polishers, wet & dry vacuums, mats." }
+]
