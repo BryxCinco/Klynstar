@@ -72,16 +72,16 @@ export function QuoteView() {
         </div>
 
         {!ready ? (
-          <div className="mt-4 h-40 animate-pulse rounded-2xl bg-cream" />
+          <div className="mt-4 h-40 animate-pulse rounded-[var(--radius-card)] bg-cream" />
         ) : items.length === 0 ? (
-          <div className="mt-4 rounded-2xl border border-dashed border-forest/20 p-8 text-center">
+          <div className="mt-4 rounded-[var(--radius-card)] border border-dashed border-line bg-white p-8 text-center">
             <IconList className="mx-auto h-10 w-10 text-sage" />
             <p className="mt-3 font-display text-2xl text-forest">Empty pa ang list mo</p>
             <p className="mx-auto mt-1 max-w-xs text-muted">Browse the catalog and tap “Add to Quote”. Or just tell us what you need in the form.</p>
             <Link href="/#products" className="btn-primary mt-5">Browse products</Link>
           </div>
         ) : (
-          <ul className="card-3d mt-4 divide-y divide-forest/10">
+          <ul className="card-3d mt-4 divide-y divide-line">
             {items.map((it) => {
               const p = getProduct(it.id);
               return (
@@ -97,7 +97,7 @@ export function QuoteView() {
                         <button type="button" onClick={() => setQty(it.key, it.qty + 1)} className="grid h-10 w-10 place-items-center text-forest" aria-label={`Increase ${it.name}`}><IconPlus className="h-4 w-4" /></button>
                       </div>
                       <span className="hidden text-[13px] text-muted sm:inline">{it.unit}</span>
-                      <button type="button" onClick={() => remove(it.key)} className="grid h-10 w-10 place-items-center rounded-full text-muted hover:bg-sand/60 hover:text-forest" aria-label={`Remove ${it.name}`}><IconTrash className="h-5 w-5" /></button>
+                      <button type="button" onClick={() => remove(it.key)} className="grid h-10 w-10 place-items-center rounded-full text-muted hover:bg-cream hover:text-forest" aria-label={`Remove ${it.name}`}><IconTrash className="h-5 w-5" /></button>
                     </div>
                   </div>
                 </li>
@@ -110,8 +110,8 @@ export function QuoteView() {
           <p className="font-semibold text-forest">Quick send — no form needed</p>
           <p className="mt-1 text-sm text-muted">Fill in your name & number on the form for faster processing, then send your list through:</p>
           <div className="mt-4 grid gap-2 sm:grid-cols-3">
-            <a href={viberShareLink(message)} className="btn bg-gradient-to-b from-[#8574f5] to-[#6450e6] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.3),0_3px_0_#4a39b8]"><IconViber className="h-5 w-5" /> Viber</a>
-            <a href={siteConfig.messaging.messenger} target="_blank" rel="noopener noreferrer" onClick={copy} className="btn bg-gradient-to-b from-[#2b8fff] to-[#0a6fe6] text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.3),0_3px_0_#0753ad]"><IconMessenger className="h-5 w-5" /> Messenger</a>
+            <a href={viberShareLink(message)} className="btn bg-[#7360F2] text-white hover:bg-[#6450e6]"><IconViber className="h-5 w-5" /> Viber</a>
+            <a href={siteConfig.messaging.messenger} target="_blank" rel="noopener noreferrer" onClick={copy} className="btn bg-[#0A7CFF] text-white hover:bg-[#0a6fe6]"><IconMessenger className="h-5 w-5" /> Messenger</a>
             <a href={mailtoLink(message)} className="btn-secondary"><IconMail className="h-5 w-5" /> Email</a>
           </div>
           <p className="mt-3 text-[13px] text-muted">Messenger: we copy your list automatically — just paste it in the chat.</p>

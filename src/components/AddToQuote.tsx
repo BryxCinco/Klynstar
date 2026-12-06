@@ -42,7 +42,7 @@ function Chips({ label, options, value, onChange }: { label: string; options: st
       <legend className="label">{label}</legend>
       <div className="flex flex-wrap gap-2">
         {options.map((o) => (
-          <label key={o} className={`cursor-pointer rounded-full border px-4 py-2.5 text-sm font-medium transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-moss ${value === o ? "border-forest bg-forest text-paper shadow-[inset_0_2px_4px_rgb(0_0_0/0.3)]" : "border-forest/15 bg-gradient-to-b from-white to-cream text-forest shadow-[0_2px_0_rgb(60_68_44/0.12)] hover:border-forest/40"}`}>
+          <label key={o} className={`cursor-pointer rounded-full border px-4 py-2.5 text-sm font-medium transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-moss ${value === o ? "border-forest bg-forest text-white" : "border-line bg-white text-ink hover:border-forest/40"}`}>
             <input type="radio" className="sr-only" name={label} value={o} checked={value === o} onChange={() => onChange(o)} />
             {o}
           </label>
@@ -68,9 +68,9 @@ export function AddToQuotePanel({ product, onAdded }: { product: Product; onAdde
       <div>
         <label htmlFor="qty" className="label">Quantity ({product.unit})</label>
         <div className="inline-flex items-center rounded-full bg-cream shadow-[var(--shadow-inset)]">
-          <button type="button" onClick={() => setQty((q) => Math.max(1, q - 1))} className="grid h-12 w-12 place-items-center rounded-full text-forest hover:bg-sand/60" aria-label="Decrease quantity"><IconMinus /></button>
+          <button type="button" onClick={() => setQty((q) => Math.max(1, q - 1))} className="grid h-12 w-12 place-items-center rounded-full text-forest hover:bg-cream" aria-label="Decrease quantity"><IconMinus /></button>
           <input id="qty" inputMode="numeric" value={qty} onChange={(e) => setQty(Math.max(1, parseInt(e.target.value.replace(/\D/g, "")) || 1))} className="h-12 w-16 bg-transparent text-center text-lg font-semibold text-forest focus:outline-none" />
-          <button type="button" onClick={() => setQty((q) => q + 1)} className="grid h-12 w-12 place-items-center rounded-full text-forest hover:bg-sand/60" aria-label="Increase quantity"><IconPlus /></button>
+          <button type="button" onClick={() => setQty((q) => q + 1)} className="grid h-12 w-12 place-items-center rounded-full text-forest hover:bg-cream" aria-label="Increase quantity"><IconPlus /></button>
         </div>
       </div>
 
