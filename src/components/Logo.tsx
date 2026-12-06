@@ -9,12 +9,12 @@ import { siteConfig } from "@/config/siteConfig";
  */
 export function KMark({ variant = "tile", className = "h-11 w-11", title }: { variant?: "tile" | "plain"; className?: string; title?: string }) {
   const tile = variant === "tile";
-  const ink = tile ? "#FAF7F0" : "#3C442C"; // main strokes
-  const accent = tile ? "#B7C08F" : "#66734B"; // rubber edge, collar, ferrule
-  const cut = tile ? "#3C442C" : "#FAF7F0"; // knock-out lines
+  const ink = tile ? "#FFFFFF" : "#263021"; // main strokes
+  const accent = tile ? "#C8D3A8" : "#5B6B3F"; // rubber edge, collar, ferrule
+  const cut = tile ? "#263021" : "#FFFFFF"; // knock-out lines
   return (
     <svg viewBox="0 0 64 64" className={className} role={title ? "img" : undefined} aria-hidden={title ? undefined : true} aria-label={title} shapeRendering="geometricPrecision">
-      {tile && <rect width="64" height="64" rx="10" fill="#3C442C" />}
+      {tile && <rect width="64" height="64" rx="10" fill="#263021" />}
       <g transform={tile ? "translate(4.2 3.6) scale(.875)" : undefined}>
         {/* squeegee */}
         <rect x="7" y="4" width="25" height="2.4" fill={accent} />
@@ -48,10 +48,10 @@ export const LogoMark = KMark;
 export function Logo({ className = "", light = false }: { className?: string; light?: boolean }) {
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <KMark className="h-11 w-11" />
+      <span className={`inline-flex rounded-[8px] ${light ? "ring-1 ring-white/30" : ""}`}><KMark className="h-11 w-11" /></span>
       <span className="flex flex-col leading-none">
-        <span className={`font-display text-[23px] font-bold tracking-[-0.01em] ${light ? "text-paper" : "text-forest"}`}>Klynstar</span>
-        <span className={`mt-1 text-[9.5px] font-extrabold tracking-[0.36em] ${light ? "text-tan" : "text-moss"}`}>MARKETING</span>
+        <span className={`font-display text-[23px] font-semibold tracking-[-0.035em] ${light ? "text-white" : "text-ink"}`}>Klynstar</span>
+        <span className={`mt-1 text-[9.5px] font-bold tracking-[0.34em] ${light ? "text-tan" : "text-moss"}`}>MARKETING</span>
       </span>
       <span className="sr-only">{siteConfig.name}</span>
     </span>

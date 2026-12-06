@@ -53,7 +53,7 @@ export function CatalogBrowser() {
   return (
     <div>
       <ProductDialog product={selected} onClose={() => setSelected(null)} />
-      <div className="sticky top-[68px] z-30 -mx-5 bg-paper/90 px-5 py-3 shadow-[0_12px_24px_-20px_rgb(60_68_44/0.6)] backdrop-blur-md sm:top-[112px] sm:mx-0 sm:rounded-xl sm:bg-white/75 sm:px-4 sm:shadow-[var(--shadow-3d)]">
+      <div className="sticky top-[72px] z-30 -mx-5 border-b border-line bg-paper/90 px-5 py-3 backdrop-blur-xl sm:mx-0 sm:rounded-[var(--radius-card)] sm:border-0 sm:bg-white/85 sm:p-3 sm:shadow-[var(--shadow-3d)]">
         <div className="flex gap-2">
           <label className="relative flex-1">
             <span className="sr-only">Search products</span>
@@ -83,7 +83,7 @@ export function CatalogBrowser() {
               onClick={() => setCat(c.id)}
               aria-pressed={category === c.id}
               className={`min-h-10 shrink-0 rounded-full border px-4 text-sm font-medium transition-colors ${
-                category === c.id ? "border-forest bg-forest text-paper shadow-[inset_0_2px_4px_rgb(0_0_0/0.3)]" : "border-forest/10 bg-gradient-to-b from-white to-cream text-forest shadow-[0_2px_0_rgb(60_68_44/0.12)] hover:border-forest/30"
+                category === c.id ? "border-forest bg-forest text-white" : "border-line bg-white text-ink hover:border-forest/40"
               }`}
             >
               {c.name}
@@ -106,7 +106,7 @@ export function CatalogBrowser() {
       </div>
 
       {results.length ? (
-        <div className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+        <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
           {results.slice(0, shown).map((p) => <ProductCard key={p.id} product={p} onOpen={setSelected} />)}
         </div>
       ) : null}
@@ -118,8 +118,8 @@ export function CatalogBrowser() {
         </div>
       ) : null}
       {results.length ? null : (
-        <div className="mt-6 rounded-2xl border border-dashed border-forest/20 p-10 text-center">
-          <p className="font-display text-2xl text-forest">Wala pa sa catalog?</p>
+        <div className="mt-6 rounded-[var(--radius-card)] border border-dashed border-line bg-white p-10 text-center">
+          <p className="font-display text-2xl font-semibold tracking-[-0.03em] text-ink">Wala pa sa catalog?</p>
           <p className="mx-auto mt-2 max-w-sm text-muted">We can source most janitorial items. Send us a message with what you need and we&apos;ll quote it.</p>
           <Link href="/#quote" className="btn-primary mt-6">Ask for this item</Link>
         </div>

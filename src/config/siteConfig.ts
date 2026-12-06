@@ -12,7 +12,7 @@ export const siteConfig = {
   shortName: "Klynstar",
   tagline: "Your one-stop shop for janitorial & custodial supplies",
   description:
-    "Klynstar Marketing is a family-owned Philippine distributor of janitorial and custodial supplies — brooms, mops, floor pads, trash bags, bins and more for offices, hotels, restaurants, resellers and homes.",
+    "Klynstar Marketing is a family-owned Philippine distributor of janitorial and custodial supplies — brooms, mops, floor pads, trash bags, bins and more for offices, hotels, restaurants, sellers and homes.",
 
   // Public URL of the deployed site (used for SEO, sitemap, Open Graph)
   url: "https://klynstar.example.com", // TODO: palitan ng real domain mo (e.g. https://klynstar.ph)

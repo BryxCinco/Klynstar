@@ -30,13 +30,13 @@ export function ProductDialog({ product, onClose }: { product: Product | null; o
       onClose={onClose}
       onClick={(e) => e.target === ref.current && onClose()}
       aria-labelledby="pd-title"
-      className="m-0 mt-auto max-h-[92dvh] w-full max-w-none overflow-hidden rounded-t-2xl bg-paper p-0 text-ink shadow-[var(--shadow-3d-hover)] backdrop:bg-forest/60 sm:m-auto sm:max-w-3xl sm:rounded-2xl"
+      className="m-0 mt-auto max-h-[92dvh] w-full max-w-none overflow-hidden rounded-t-3xl bg-white p-0 text-ink shadow-[var(--shadow-3d-hover)] backdrop:bg-ink/60 backdrop:backdrop-blur-sm sm:m-auto sm:max-w-3xl sm:rounded-3xl"
     >
       {product && (
         <div className="flex max-h-[92dvh] flex-col">
-          <div className="flex items-center justify-between gap-3 border-b border-forest/10 px-4 py-3 sm:px-6">
-            <p className="truncate text-[11px] font-extrabold uppercase tracking-[0.16em] text-moss">{cat?.name}</p>
-            <button type="button" onClick={onClose} className="grid h-11 w-11 shrink-0 place-items-center rounded-lg text-forest hover:bg-sand/60" aria-label="Close">
+          <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-3 sm:px-6">
+            <p className="truncate text-[14px] font-medium text-moss">{cat?.name}</p>
+            <button type="button" onClick={onClose} className="grid h-11 w-11 shrink-0 place-items-center rounded-lg text-forest hover:bg-cream" aria-label="Close">
               <IconClose className="h-6 w-6" />
             </button>
           </div>

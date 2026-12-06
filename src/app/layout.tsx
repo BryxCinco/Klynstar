@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import { Bricolage_Grotesque, Figtree } from "next/font/google";
 import { siteConfig } from "@/config/siteConfig";
 import { QuoteProvider } from "@/components/QuoteProvider";
 import { Header } from "@/components/Header";
@@ -8,8 +8,8 @@ import { FloatingChat } from "@/components/FloatingChat";
 import { LocalBusinessJsonLd } from "@/components/JsonLd";
 import "./globals.css";
 
-const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", style: ["normal", "italic"], display: "swap" });
-const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
+const bricolage = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bricolage", display: "swap" });
+const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -31,13 +31,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-export const viewport: Viewport = { themeColor: "#3C442C", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#263021", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-PH" className={`${fraunces.variable} ${manrope.variable}`}>
+    <html lang="en-PH" className={`${bricolage.variable} ${figtree.variable}`}>
       <body className="min-h-screen">
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-forest focus:px-4 focus:py-2 focus:text-paper">
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-forest focus:text-white focus:px-4 focus:py-2 focus:text-paper">
           Skip to content
         </a>
         <QuoteProvider>
