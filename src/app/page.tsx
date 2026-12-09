@@ -17,6 +17,15 @@ const perks = [
   { icon: IconShield, title: "Official receipts", text: "VAT-registered supplier" },
 ];
 
+const brands = [
+  { name: "3M", src: "/images/brands/3m.webp", fill: false },
+  { name: "Scotch-Brite", src: "/images/brands/scotchbrite.webp", fill: true },
+  { name: "Lysol", src: "/images/brands/lysol.webp", fill: false },
+  { name: "Green Cross", src: "/images/brands/greencross.webp", fill: false },
+  { name: "Zonrox", src: "/images/brands/zonrox.webp", fill: true },
+  { name: "Glade", src: "/images/brands/glade.webp", fill: false },
+];
+
 const audiences = [
   { icon: IconStore, label: "Sellers & sari-sari stores" },
   { icon: IconBed, label: "Hotels & resorts" },
@@ -80,6 +89,29 @@ export default function Home() {
                   <p className="text-[15px] font-semibold">{title}</p>
                   <p className="text-[13.5px] leading-snug text-white/60">{text}</p>
                 </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ───────── BRANDS ───────── */}
+      <section className="border-b border-line bg-white py-12 sm:py-14" aria-labelledby="brands-h">
+        <div className="container-k grid items-center gap-6 lg:grid-cols-[200px_1fr] lg:gap-10">
+          <div>
+            <h2 id="brands-h" className="font-display text-[26px] font-semibold leading-[1.05] tracking-[-0.03em] text-ink">Brands we carry</h2>
+            <p className="mt-1.5 text-[14px] text-muted">Genuine products from names you trust.</p>
+          </div>
+          <ul className="grid grid-cols-3 gap-3 sm:grid-cols-6">
+            {brands.map((b) => (
+              <li key={b.name} className={`relative h-20 overflow-hidden rounded-2xl ring-1 ring-line sm:h-24 ${b.fill ? "" : "bg-white"}`}>
+                <Image
+                  src={b.src}
+                  alt={b.name}
+                  fill
+                  sizes="(min-width: 640px) 180px, 33vw"
+                  className={b.fill ? "object-cover" : "object-contain p-3 sm:p-4"}
+                />
               </li>
             ))}
           </ul>
