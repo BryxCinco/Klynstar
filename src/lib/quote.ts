@@ -23,6 +23,11 @@ export type Customer = {
   message?: string;
 };
 
+/** "5 boxes", "1 pc" */
+export function quantity(qty: number, unit: string) {
+  return `${qty} ${unit}${qty === 1 ? "" : /x$/.test(unit) ? "es" : "s"}`;
+}
+
 export function itemKey(id: string, size?: string, color?: string) {
   return [id, size ?? "", color ?? ""].join("|");
 }
@@ -33,7 +38,7 @@ export function buildQuoteMessage(items: QuoteItem[], c: Customer = {}) {
   lines.push("");
   items.forEach((it, i) => {
     const opts = [it.size, it.color].filter(Boolean).join(", ");
-    lines.push(`${i + 1}. ${it.name}${opts ? ` (${opts})` : ""} — ${it.qty} ${it.unit}${it.qty > 1 && !/s$/.test(it.unit) ? "s" : ""}`);
+    lines.push(`${i + 1}. ${it.name}${opts ? ` (${opts})` : ""} — ${quantity(it.qty, it.unit)}`);
   });
   const isBusiness = c.buyer !== "personal";
   const info = [

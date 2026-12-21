@@ -14,11 +14,12 @@ const FREQUENCIES = ["One-time order", "Weekly", "Monthly", "Quarterly", "Not su
 type Status = { kind: "idle" | "sending" | "sent" | "error"; msg?: string };
 
 export function QuoteView() {
-  const { items, ready, setQty, remove, clear, closeList } = useQuote();
+  const { items, ready, setQty, remove, clear, closeList, lastSent, markSent, reorder } = useQuote();
   const [c, setC] = useState<Customer>({ buyer: "business" });
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [choosing, setChoosing] = useState(false);
+  const [sentVia, setSentVia] = useState(false);
   const sendRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     if (!choosing) return;
@@ -31,6 +32,15 @@ export function QuoteView() {
   const browse = () => {
     closeList();
     setTimeout(() => document.getElementById("products")?.scrollIntoView(), 50);
+  };
+  const startNew = () => {
+    clear();
+    setChoosing(false);
+    setSentVia(false);
+  };
+  const onSend = () => {
+    markSent();
+    setSentVia(true);
   };
   const isBusiness = c.buyer !== "personal";
   const update = (k: keyof Customer) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => setC((v) => ({ ...v, [k]: e.target.value }));
@@ -63,6 +73,7 @@ export function QuoteView() {
       });
       if (!res.ok) throw new Error();
       setStatus({ kind: "sent", msg: "Salamat! We received your request and will reply within business hours." });
+      markSent();
       clear();
     } catch {
       setStatus({ kind: "error", msg: "Sending failed. Please try Viber, Messenger or call us instead." });
@@ -85,7 +96,11 @@ export function QuoteView() {
             <IconList className="mx-auto h-10 w-10 text-sage" />
             <p className="mt-3 font-display text-2xl text-forest">Empty pa ang list mo</p>
             <p className="mx-auto mt-1 max-w-xs text-muted">Browse the catalog and tap “Add to Quote”. Or just tell us what you need in the form.</p>
-            <button type="button" onClick={browse} className="btn-primary mt-5">Browse products</button>
+            <div className="mt-5 flex flex-wrap justify-center gap-2">
+              {lastSent && <button type="button" onClick={reorder} className="btn-primary">Order again ({lastSent.items.length} {lastSent.items.length === 1 ? "item" : "items"})</button>}
+              <button type="button" onClick={browse} className={lastSent ? "btn-secondary" : "btn-primary"}>Browse products</button>
+            </div>
+            {lastSent && <p className="mt-3 text-[13px] text-muted">Your last list was from {new Date(lastSent.date).toLocaleDateString("en-PH", { month: "long", day: "numeric", year: "numeric" })}.</p>}
           </div>
         ) : (
           <ul className="card-3d mt-4 divide-y divide-line">
@@ -116,7 +131,8 @@ export function QuoteView() {
         {items.length > 0 && !choosing && <div className="card-3d mt-6 p-5">
           <p className="font-semibold text-forest">Quick send, no form needed</p>
           <p className="mt-1 text-sm text-muted">Send your list straight to us through:</p>
-          <SendOptions message={message} />
+          <SendOptions message={message} onSend={onSend} />
+          {sentVia && <NewList onClick={startNew} />}
         </div>}
       </section>
 
@@ -126,7 +142,8 @@ export function QuoteView() {
           <div className="card-3d p-5 sm:p-7">
             <h3 ref={sendRef} tabIndex={-1} className="display-title scroll-mt-6 text-2xl focus:outline-none">One last step: send it to us</h3>
             <p className="mt-1 text-sm text-muted">Your request is ready but not sent yet. Choose how to send it.</p>
-            <SendOptions message={message} />
+            <SendOptions message={message} onSend={onSend} />
+            {sentVia && items.length > 0 && <NewList onClick={startNew} />}
             <label htmlFor="quote-text" className="label mt-5">Your request</label>
             <textarea id="quote-text" readOnly rows={9} value={message} onFocus={(e) => e.target.select()} className="field py-3" />
             <button type="button" onClick={() => setChoosing(false)} className="mt-3 min-h-10 text-sm font-semibold text-moss hover:text-forest">Edit my details</button>
@@ -203,8 +220,17 @@ export function QuoteView() {
   );
 }
 
+function NewList({ onClick }: { onClick: () => void }) {
+  return (
+    <div className="mt-4 rounded-xl bg-cream p-4 text-sm">
+      <p>Already sent it? Start a new list. You can bring this one back anytime with “Order again”.</p>
+      <button type="button" onClick={onClick} className="btn-secondary mt-3 !min-h-11">Start a new list</button>
+    </div>
+  );
+}
+
 /** Ways to send the message. Viber and Messenger also copy it, in case the app opens without the text. */
-function SendOptions({ message }: { message: string }) {
+function SendOptions({ message, onSend }: { message: string; onSend: () => void }) {
   const [note, setNote] = useState("");
   const copy = async (ok: string) => {
     try {
@@ -217,12 +243,12 @@ function SendOptions({ message }: { message: string }) {
   return (
     <>
       <div className="mt-4 grid grid-cols-2 gap-2">
-        <a href={viberChatLink(message)} onClick={() => copy(`List copied. Paste it in Viber if the chat is empty. No Viber here? Message ${siteConfig.contact.mobile} from your phone.`)} className="btn bg-[#7360F2] !px-3 text-white hover:bg-[#6450e6]"><IconViber className="h-5 w-5" /> Viber</a>
-        <a href={siteConfig.messaging.messenger} target="_blank" rel="noopener noreferrer" onClick={() => copy("List copied. Paste it in the Messenger chat.")} className="btn bg-[#0A7CFF] !px-3 text-white hover:bg-[#0a6fe6]"><IconMessenger className="h-5 w-5 shrink-0" /> Messenger</a>
-        <a href={gmailLink(message)} target="_blank" rel="noopener noreferrer" className="btn-secondary !px-3"><IconMail className="h-5 w-5" /> Gmail</a>
-        <a href={mailtoLink(message)} className="btn-secondary !px-3"><IconMail className="h-5 w-5" /> Email app</a>
+        <a href={viberChatLink(message)} onClick={() => { onSend(); copy(`List copied. Paste it in Viber if the chat is empty. No Viber here? Message ${siteConfig.contact.mobile} from your phone.`); }} className="btn bg-[#7360F2] !px-3 text-white hover:bg-[#6450e6]"><IconViber className="h-5 w-5" /> Viber</a>
+        <a href={siteConfig.messaging.messenger} target="_blank" rel="noopener noreferrer" onClick={() => { onSend(); copy("List copied. Paste it in the Messenger chat."); }} className="btn bg-[#0A7CFF] !px-3 text-white hover:bg-[#0a6fe6]"><IconMessenger className="h-5 w-5 shrink-0" /> Messenger</a>
+        <a href={gmailLink(message)} onClick={onSend} target="_blank" rel="noopener noreferrer" className="btn-secondary !px-3"><IconMail className="h-5 w-5" /> Gmail</a>
+        <a href={mailtoLink(message)} onClick={onSend} className="btn-secondary !px-3"><IconMail className="h-5 w-5" /> Email app</a>
       </div>
-      <button type="button" onClick={() => copy("List copied. Paste it in any chat or email.")} className="mt-2 min-h-10 text-sm font-semibold text-moss hover:text-forest">Copy list as text</button>
+      <button type="button" onClick={() => { onSend(); copy("List copied. Paste it in any chat or email."); }} className="mt-2 min-h-10 text-sm font-semibold text-moss hover:text-forest">Copy list as text</button>
       <p role="status" className="text-sm text-moss">{note}</p>
     </>
   );

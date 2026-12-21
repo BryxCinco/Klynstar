@@ -1,12 +1,13 @@
 import { Suspense } from "react";
 import Image from "next/image";
 import { siteConfig } from "@/config/siteConfig";
-import testimonials from "../../data/testimonials.json";
 import faqs from "../../data/faq.json";
 import { CatalogBrowser } from "@/components/CatalogBrowser";
+import { Kits } from "@/components/Kits";
+import { SupplyCalculator } from "@/components/SupplyCalculator";
 import { QuoteButton } from "@/components/QuoteButton";
 import {
-  IconArrow, IconBed, IconBuilding, IconChat, IconClock, IconCross, IconHome, IconList,
+  IconArrow, IconBed, IconBuilding, IconChat, IconClock, IconCross, IconDownload, IconHome, IconList,
   IconMail, IconPhone, IconPin, IconPlus, IconShield, IconStore, IconTag, IconTruck, IconUtensils, IconViber, IconMessenger,
 } from "@/components/Icons";
 
@@ -118,16 +119,29 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ───────── KITS ───────── */}
+      <section id="kits" className="container-k scroll-mt-20 pt-24 sm:pt-32" aria-labelledby="kits-h">
+        <div id="kits-h"><SectionHead title="Start with a ready-made kit" sub="Add a full set in one tap, then change the quantities to fit your place." /></div>
+        <div className="mt-10"><Kits /></div>
+      </section>
+
       {/* ───────── PRODUCTS ───────── */}
       <section id="products" className="container-k scroll-mt-20 py-24 sm:py-32" aria-labelledby="products-h">
         <div id="products-h">
           <SectionHead title="Our products" sub="Tap “Add to Quote” on what you need and we'll send a personal quotation. No checkout, no payment online." />
+          <a href="/klynstar-catalog.pdf" download className="btn-secondary mt-6"><IconDownload className="h-5 w-5" /> Download catalog (PDF)</a>
         </div>
         <div className="mt-10">
           <Suspense fallback={<div className="h-96" />}>
             <CatalogBrowser />
           </Suspense>
         </div>
+      </section>
+
+      {/* ───────── CALCULATOR ───────── */}
+      <section id="calculator" className="container-k scroll-mt-20 pb-24 sm:pb-32" aria-labelledby="calc-h">
+        <div id="calc-h"><SectionHead title="How much do you need each month?" sub="Tell us about your office and get a starting list you can send for a quote." /></div>
+        <div className="mt-10"><SupplyCalculator /></div>
       </section>
 
       {/* ───────── ABOUT ───────── */}
@@ -209,22 +223,6 @@ export default function Home() {
             <a href={siteConfig.messaging.viber} className="btn-ghost-dark"><IconViber className="h-5 w-5" /> Viber</a>
             <a href={siteConfig.messaging.messenger} target="_blank" rel="noopener noreferrer" className="btn-ghost-dark"><IconMessenger className="h-5 w-5" /> Messenger</a>
           </div>
-        </div>
-      </section>
-
-      {/* ───────── TESTIMONIALS ───────── */}
-      <section className="container-k py-24 sm:py-32" aria-labelledby="t-h">
-        <div id="t-h"><SectionHead title="Trusted by suki across Luzon" /></div>
-        <div className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
-          {testimonials.map((t) => (
-            <figure key={t.name} className="flex flex-col border-t border-ink pt-6">
-              <blockquote className="flex-1 font-display text-[21px] leading-snug tracking-[-0.015em] text-ink">“{t.quote}”</blockquote>
-              <figcaption className="mt-6">
-                <p className="font-semibold text-ink">{t.name}</p>
-                <p className="text-[14px] text-muted">{t.role}</p>
-              </figcaption>
-            </figure>
-          ))}
         </div>
       </section>
 

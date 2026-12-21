@@ -1,0 +1,45 @@
+[
+  { "id": "office", "name": "Office kit", "for": "For an office with about 30 to 50 people", "items": [
+    { "id": "jumbo-tissue-roll-12-rolls-box", "qty": 1 },
+    { "id": "interfolded-paper-towel-30-box", "qty": 1 },
+    { "id": "trash-bags-black-100s-pack", "size": "M 22x24in", "qty": 2 },
+    { "id": "mop-squeezer-36l", "qty": 1 },
+    { "id": "cotton-mop-head-colored-400g", "qty": 2 },
+    { "id": "aluminum-mop-handle-heavy-duty-clip-type-5ft", "color": "Blue", "qty": 1 },
+    { "id": "folding-standing-broom-dustpan-set", "qty": 1 },
+    { "id": "microfiber-cloth-40-x-40cm", "color": "Blue", "qty": 6 },
+    { "id": "wet-floor-sign-a-type", "qty": 1 }
+  ] },
+  { "id": "restaurant", "name": "Restaurant kit", "for": "For kitchens, dining areas and canteens", "items": [
+    { "id": "floor-squeegee-22in-colored-fiberglass", "qty": 2 },
+    { "id": "heavy-duty-push-brush", "qty": 1 },
+    { "id": "scouring-pad-10pcs-bundle", "qty": 3 },
+    { "id": "3m-scotch-brite-with-foam-2-in-1", "qty": 6 },
+    { "id": "trash-bags-black-100s-pack", "size": "XL 30x37in", "qty": 3 },
+    { "id": "rubber-gloves", "color": "Yellow", "qty": 4 },
+    { "id": "interfolded-paper-towel-30-box", "qty": 1 },
+    { "id": "segregation-bin-hooded", "color": "Green", "qty": 1 },
+    { "id": "wet-floor-sign-a-type", "qty": 2 }
+  ] },
+  { "id": "hotel", "name": "Hotel housekeeping kit", "for": "For one housekeeping team in a hotel or resort", "items": [
+    { "id": "janitorial-cart-with-vinyl-bag", "qty": 1 },
+    { "id": "tissue-roll-48-rolls-case", "qty": 2 },
+    { "id": "trash-bags-clear-colored-100s-pack", "size": "S 18x20in", "color": "Clear", "qty": 3 },
+    { "id": "microfiber-cloth-40-x-40cm", "color": "White", "qty": 12 },
+    { "id": "spray-bottle-500ml-colored-trigger", "color": "Green", "qty": 4 },
+    { "id": "toilet-brush-with-holder", "qty": 4 },
+    { "id": "stainless-steel-window-squeegee", "size": "14in", "qty": 1 },
+    { "id": "microfiber-dust-mop-20in", "qty": 1 },
+    { "id": "rubber-gloves", "color": "Yellow", "qty": 4 }
+  ] },
+  { "id": "restroom", "name": "Restroom kit", "for": "For setting up or restocking two restrooms", "items": [
+    { "id": "jumbo-tissue-roll-12-rolls-box", "qty": 1 },
+    { "id": "hand-soap-dispenser-1l", "qty": 2 },
+    { "id": "toilet-brush-with-holder", "qty": 2 },
+    { "id": "toilet-bowl-plunger-hd-plastic-handle", "qty": 2 },
+    { "id": "stainless-step-bin", "size": "12L", "qty": 2 },
+    { "id": "trash-bags-black-100s-pack", "size": "S 18x20in", "qty": 1 },
+    { "id": "rubber-gloves", "color": "Orange", "qty": 2 },
+    { "id": "spray-bottle-500ml-round", "qty": 2 }
+  ] }
+]
