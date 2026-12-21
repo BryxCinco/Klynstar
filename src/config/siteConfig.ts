@@ -68,14 +68,14 @@ export const siteConfig = {
   terms: [
     "Quotations are inclusive of 12% VAT.",
     "Quotations are valid for 15 days from date of offer.",
-    "FREE delivery within Metro Manila for a single minimum purchase of ₱5,000.",
-    "Minimum order amount applies for Bulacan, Pampanga, Laguna and Cavite.",
+    "FREE delivery within Metro Manila, including Quezon City, for a single minimum purchase of ₱5,000.",
+    "Minimum order amount applies for Bulacan, Laguna and Cavite.",
     "Ex-stock, subject to confirmation.",
     "Payment terms as agreed upon.",
     "Quoted rates are subject to change without prior notice.",
   ],
 
-  serviceArea: ["Metro Manila", "Bulacan", "Pampanga", "Laguna", "Cavite"],
+  serviceArea: ["Metro Manila", "Quezon City", "Bulacan", "Laguna", "Cavite"],
   freeDeliveryMinimum: "₱5,000",
   foundedYear: "2000", // TODO: palitan ng tamang taon
 } as const;

@@ -5,7 +5,7 @@ import { QuoteProvider } from "@/components/QuoteProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { QuoteDialog } from "@/components/QuoteDialog";
-import { FloatingChat } from "@/components/FloatingChat";
+import { ChatBot } from "@/components/ChatBot";
 import { LocalBusinessJsonLd } from "@/components/JsonLd";
 import "./globals.css";
 
@@ -45,7 +45,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <Header />
           <main id="main">{children}</main>
           <Footer />
-          <FloatingChat />
+          <ChatBot />
           <QuoteDialog />
         </QuoteProvider>
         <LocalBusinessJsonLd />
