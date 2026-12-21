@@ -1,9 +1,8 @@
 import { siteConfig } from "@/config/siteConfig";
+import type { Both, Lang } from "./lang";
 import { getCategory, products, type Product } from "./products";
 
 /** Preset answers and catalog search. Runs in the browser: no AI service, and nothing the customer types is sent anywhere. (Voice input is separate: see useSpeech.) */
-export type Lang = "en" | "tl";
-type Both = Record<Lang, string>;
 type Draft<T> = {
   text: T;
   products?: Product[];
@@ -25,7 +24,7 @@ const WELCOME: Both = {
 };
 
 const free = siteConfig.freeDeliveryMinimum;
-const HOURS = siteConfig.hours.map((h) => `${h.days}: ${h.time}`).join("\n");
+const hours = (lang: Lang) => siteConfig.hours.map((h) => `${h.days[lang]}: ${h.time[lang]}`).join("\n");
 const clean = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
 
 const METRO = /\b(metro manila|ncr|manila|quezon city|qc|makati|taguig|bgc|pasig|mandaluyong|san juan|pasay|paranaque|las pinas|muntinlupa|alabang|marikina|caloocan|malabon|navotas|valenzuela|pateros|cubao|ortigas)\b/;
@@ -43,8 +42,8 @@ const INTENTS: { test: RegExp; reply: Draft<Both> }[] = [
   { test: /\b(catalog|catalogue|pdf|brochure|listahan)\b/, reply: { text: { en: "Here is our full catalog with photos.", tl: "Narito ang buong catalog na may mga litrato." }, link: { href: "/klynstar-catalog.pdf", label: { en: "Download catalog (PDF)", tl: "I-download ang catalog (PDF)" }, download: true } } },
   { test: /\b(kits?|packages?|set up|bagong opisina|new office)\b/, reply: { text: { en: "We have ready-made kits for offices, restaurants, hotels and restrooms. One tap adds everything to your quote list.", tl: "May ready-made kits kami para sa office, restaurant, hotel at restroom. Isang pindot, pasok lahat sa quote list." }, link: { href: "/#kits", label: { en: "See the kits", tl: "Tingnan ang kits" } } } },
   { test: /\b(ilan|gaano karami|how many|calculator|estimate|kwenta|kuwenta|monthly|month|buwan)\b/, reply: { text: { en: "Use the calculator: enter your people, restrooms and floors to see estimated supplies for one month.", tl: "Gamitin ang calculator: ilagay ang bilang ng tao, restroom at floor para makita ang tantyang supplies sa isang buwan." }, link: { href: "/#calculator", label: { en: "Open the calculator", tl: "Buksan ang calculator" } } } },
-  { test: /\b(oras|bukas|open|opening|hours|schedule|sarado|closed?|sabado|linggo|saturday|sunday)\b/, reply: { text: { en: `Our hours:\n${HOURS}`, tl: `Oras namin:\n${HOURS}` }, contact: true } },
-  { test: /\b(order\w*|umorder|buy|bumili|bibili|quotes?|quotation|paano|pano|how)\b/, reply: { text: { en: "1. Tap “Add to Quote” on the items you need.\n2. Open your quote list and set the quantities.\n3. Send it by Viber, Messenger or email.\n4. We reply with your quotation, stock and delivery schedule.", tl: "1. Pindutin ang “Add to Quote” sa mga kailangan ninyo.\n2. Buksan ang quote list at ayusin ang dami.\n3. I-send sa Viber, Messenger o email.\n4. Sasagot kami ng quotation, stock at delivery schedule." }, openList: true } },
+  { test: /\b(oras|bukas|open|opening|hours|schedule|sarado|closed?|sabado|linggo|saturday|sunday)\b/, reply: { text: { en: `Our hours:\n${hours("en")}`, tl: `Oras namin:\n${hours("tl")}` }, contact: true } },
+  { test: /\b(order\w*|umorder|buy|bumili|bibili|quotes?|quotation|paano|pano|how)\b/, reply: { text: { en: "1. Tap “Add to Quote” on the items you need.\n2. Open your quote list and set the quantities.\n3. Send it by Viber, Messenger or email.\n4. We reply with your quotation, stock and delivery schedule.", tl: "1. Pindutin ang “Idagdag” sa mga kailangan ninyo.\n2. Buksan ang quote list at ayusin ang dami.\n3. I-send sa Viber, Messenger o email.\n4. Sasagot kami ng quotation, stock at delivery schedule." }, openList: true } },
   { test: /\b(salamat|thanks|thank you|ty)\b/, reply: { text: { en: "You're welcome! Message us anytime you need something else.", tl: "Walang anuman po! Mag-message lang kung may kailangan pa kayo." } } },
   { test: /^(hi|hello|hey|kumusta|kamusta|good (morning|afternoon|evening)|magandang \w+)\b/, reply: { text: { en: "Hello! What are you looking for? Type a product, for example “mop” or “trash bag”.", tl: "Hello po! Ano ang hanap ninyo? Isulat ang product, halimbawa “mop” o “trash bag”." } } },
 ];

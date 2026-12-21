@@ -4,12 +4,15 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { navLinks, siteConfig } from "@/config/siteConfig";
+import { LanguageButton, useLang, useT } from "./Language";
 import { Logo } from "./Logo";
 import { useQuote } from "./QuoteProvider";
 import { IconClose, IconList, IconMenu, IconPhone } from "./Icons";
 
 export function Header() {
   const pathname = usePathname();
+  const lang = useLang();
+  const t = useT();
   const { count, ready, openList } = useQuote();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -62,18 +65,19 @@ export function Header() {
                 key={l.href}
                 href={l.href}
                 aria-current={isActive(l.href) ? "page" : undefined}
-                className={`rounded-full px-4 py-2 text-[15px] font-medium transition-colors ${
+                className={`whitespace-nowrap rounded-full px-3 py-2 text-[15px] xl:px-4 font-medium transition-colors ${
                   overHero
                     ? isActive(l.href) ? "bg-white/15 text-white" : "text-white/75 hover:text-white"
                     : isActive(l.href) ? "bg-cream text-ink" : "text-muted hover:text-ink"
                 }`}
               >
-                {l.label}
+                {l.label[lang]}
               </Link>
             ))}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
+            <LanguageButton short className={`h-11 min-w-11 rounded-full px-2.5 text-[15px] font-semibold ${overHero ? "text-white hover:bg-white/10" : "text-ink hover:bg-cream"}`} />
             <button
               type="button"
               onClick={() => { setOpen(false); openList(); }}
@@ -94,7 +98,7 @@ export function Header() {
               className={`grid h-11 w-11 place-items-center rounded-full lg:hidden ${overHero ? "text-white hover:bg-white/10" : "text-ink hover:bg-cream"}`}
               aria-expanded={open}
               aria-controls="mobile-nav"
-              aria-label={open ? "Close menu" : "Open menu"}
+              aria-label={open ? t("Close menu", "Isara ang menu") : t("Open menu", "Buksan ang menu")}
               onClick={() => setOpen((v) => !v)}
             >
               {open ? <IconClose className="h-6 w-6" /> : <IconMenu className="h-6 w-6" />}
@@ -114,14 +118,14 @@ export function Header() {
                   onClick={() => setOpen(false)}
                   className={`flex min-h-16 items-center border-b border-line font-display text-[28px] font-semibold tracking-[-0.03em] ${isActive(l.href) ? "text-moss" : "text-ink"}`}
                 >
-                  {l.label}
+                  {l.label[lang]}
                 </Link>
               </li>
             ))}
           </ul>
           <div className="container-k space-y-3 pb-10">
             <a href={`tel:+${siteConfig.contact.mobileIntl}`} className="btn-secondary w-full">
-              <IconPhone /> Call {siteConfig.contact.mobile}
+              <IconPhone /> {t("Call", "Tumawag sa")} {siteConfig.contact.mobile}
             </a>
           </div>
         </nav>

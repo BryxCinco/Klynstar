@@ -5,6 +5,7 @@ import { QuoteProvider } from "@/components/QuoteProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { QuoteDialog } from "@/components/QuoteDialog";
+import { LanguagePrompt, T } from "@/components/Language";
 import { ChatBot } from "@/components/ChatBot";
 import { LocalBusinessJsonLd } from "@/components/JsonLd";
 import "./globals.css";
@@ -39,13 +40,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en-PH" className={`${bricolage.variable} ${figtree.variable}`}>
       <body className="min-h-screen">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-forest focus:text-white focus:px-4 focus:py-2 focus:text-paper">
-          Skip to content
+          <T en="Skip to content" tl="Lumaktaw sa nilalaman" />
         </a>
         <QuoteProvider>
           <Header />
           <main id="main">{children}</main>
           <Footer />
           <ChatBot />
+          <LanguagePrompt />
           <QuoteDialog />
         </QuoteProvider>
         <LocalBusinessJsonLd />

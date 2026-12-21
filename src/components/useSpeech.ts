@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import type { Lang } from "@/lib/chatbot";
+import type { Lang } from "@/lib/lang";
 
 // The Web Speech API is not in TypeScript's DOM types yet, so describe only what we use.
 type Recognition = {

@@ -49,9 +49,9 @@ export const siteConfig = {
   },
 
   hours: [
-    { days: "Monday – Friday", time: "8:00 AM – 5:00 PM" }, // TODO: confirm
-    { days: "Saturday", time: "8:00 AM – 12:00 NN" }, // TODO: confirm
-    { days: "Sunday & Holidays", time: "Closed" },
+    { days: { en: "Monday – Friday", tl: "Lunes – Biyernes" }, time: { en: "8:00 AM – 5:00 PM", tl: "8:00 AM – 5:00 PM" } }, // TODO: confirm
+    { days: { en: "Saturday", tl: "Sabado" }, time: { en: "8:00 AM – 12:00 NN", tl: "8:00 AM – 12:00 NN" } }, // TODO: confirm
+    { days: { en: "Sunday & Holidays", tl: "Linggo at Holiday" }, time: { en: "Closed", tl: "Sarado" } },
   ],
 
   /**
@@ -66,13 +66,13 @@ export const siteConfig = {
   formEndpoint: "",
 
   terms: [
-    "Quotations are inclusive of 12% VAT.",
-    "Quotations are valid for 15 days from date of offer.",
-    "FREE delivery within Metro Manila, including Quezon City, for a single minimum purchase of ₱5,000.",
-    "Minimum order amount applies for Bulacan, Laguna and Cavite.",
-    "Ex-stock, subject to confirmation.",
-    "Payment terms as agreed upon.",
-    "Quoted rates are subject to change without prior notice.",
+    { en: "Quotations are inclusive of 12% VAT.", tl: "Kasama na ang 12% VAT sa quotation." },
+    { en: "Quotations are valid for 15 days from date of offer.", tl: "Valid ang quotation nang 15 araw mula sa petsa nito." },
+    { en: "FREE delivery within Metro Manila, including Quezon City, for a single minimum purchase of ₱5,000.", tl: "LIBRENG delivery sa Metro Manila, kasama ang Quezon City, para sa isang order na ₱5,000 pataas." },
+    { en: "Minimum order amount applies for Bulacan, Laguna and Cavite.", tl: "May minimum order amount para sa Bulacan, Laguna at Cavite." },
+    { en: "Ex-stock, subject to confirmation.", tl: "Depende sa stock at kailangan pang kumpirmahin." },
+    { en: "Payment terms as agreed upon.", tl: "Ayon sa mapagkakasunduan ang paraan ng pagbabayad." },
+    { en: "Quoted rates are subject to change without prior notice.", tl: "Puwedeng magbago ang presyo nang walang paunang abiso." },
   ],
 
   serviceArea: ["Metro Manila", "Quezon City", "Bulacan", "Laguna", "Cavite"],
@@ -83,11 +83,11 @@ export const siteConfig = {
 export type SiteConfig = typeof siteConfig;
 
 export const navLinks = [
-  { href: "/#home", label: "Home" },
-  { href: "/#kits", label: "Kits" },
-  { href: "/#products", label: "Products" },
-  { href: "/#about", label: "About" },
-  { href: "/#how", label: "How to Order" },
-  { href: "/#faq", label: "FAQ" },
-  { href: "/#quote", label: "Contact" },
+  { href: "/#home", label: { en: "Home", tl: "Home" } },
+  { href: "/#kits", label: { en: "Kits", tl: "Kits" } },
+  { href: "/#products", label: { en: "Products", tl: "Produkto" } },
+  { href: "/#about", label: { en: "About", tl: "Tungkol" } },
+  { href: "/#how", label: { en: "How to Order", tl: "Pag-order" } },
+  { href: "/#faq", label: { en: "FAQ", tl: "Mga Tanong" } },
+  { href: "/#quote", label: { en: "Contact", tl: "Contact" } },
 ] as const;

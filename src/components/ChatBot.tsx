@@ -2,11 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 import { siteConfig } from "@/config/siteConfig";
-import { answer, QUICK_QUESTIONS, type Lang, type Reply } from "@/lib/chatbot";
+import { answer, QUICK_QUESTIONS, type Reply } from "@/lib/chatbot";
+import { LANG_NAMES, type Lang } from "@/lib/lang";
 import type { Product } from "@/lib/products";
 import { viberChatLink } from "@/lib/quote";
 import { QuickAddButton } from "./AddToQuote";
 import { IconArrow, IconChat, IconClose, IconDownload, IconList, IconMessenger, IconMic, IconPhone, IconViber } from "./Icons";
+import { setLang, useLang, useT } from "./Language";
 import { ProductArt } from "./ProductArt";
 import { ProductDialog } from "./ProductDialog";
 import { useQuote } from "./QuoteProvider";
@@ -15,99 +17,30 @@ import { useSpeech } from "./useSpeech";
 /** `typed`: the typing animation has finished, so reopening the chat does not replay it. */
 type Message = { typed?: boolean } & ({ from: "bot"; question?: string } | { from: "me"; text: string });
 const SHOWN = 3;
-const LANG_KEY = "klynstar-chat-lang";
-const WELCOMED_KEY = "klynstar-welcomed";
 const UI = {
-  en: { name: "English", close: "Close chat", placeholder: "e.g. do you have mops?", input: "Your question", send: "Send question", listening: "Listening… speak now.", mic: "Ask by voice", stop: "Stop listening", all: "Show all" },
-  tl: { name: "Tagalog", close: "Isara ang chat", placeholder: "Hal. may mop ba kayo?", input: "Ang tanong ninyo", send: "I-send ang tanong", listening: "Nakikinig… magsalita na po.", mic: "Magtanong gamit ang boses", stop: "Itigil ang pakikinig", all: "Ipakita lahat" },
+  en: { close: "Close chat", placeholder: "e.g. do you have mops?", input: "Your question", send: "Send question", listening: "Listening… speak now.", mic: "Ask by voice", stop: "Stop listening", all: "Show all" },
+  tl: { close: "Isara ang chat", placeholder: "Hal. may mop ba kayo?", input: "Ang tanong ninyo", send: "I-send ang tanong", listening: "Nakikinig… magsalita na po.", mic: "Magtanong gamit ang boses", stop: "Itigil ang pakikinig", all: "Ipakita lahat" },
 } satisfies Record<Lang, Record<string, string>>;
 
-// Storage can be blocked (private mode, in-app browsers); the chat still works without it.
-const read = (s: "localStorage" | "sessionStorage", k: string) => {
-  try {
-    return window[s].getItem(k);
-  } catch {
-    return null;
-  }
-};
-const write = (s: "localStorage" | "sessionStorage", k: string, v: string) => {
-  try {
-    window[s].setItem(k, v);
-  } catch {}
-};
-
 export function ChatBot() {
-  const [view, setView] = useState<"closed" | "welcome" | "chat">("closed");
-  const [lang, setLang] = useState<Lang>("tl");
+  const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([{ from: "bot" }]);
-
-  const pick = (l: Lang) => {
-    setLang(l);
-    write("localStorage", LANG_KEY, l);
-  };
-  const openChat = () => {
-    if (read("localStorage", LANG_KEY) === "en") setLang("en");
-    write("sessionStorage", WELCOMED_KEY, "1");
-    setView("chat");
-  };
-
-  // Welcome the visitor once per visit, 3 seconds in, but never on top of something they already opened or are typing in.
-  useEffect(() => {
-    if (read("sessionStorage", WELCOMED_KEY)) return;
-    const timer = setInterval(() => {
-      if (read("sessionStorage", WELCOMED_KEY)) return clearInterval(timer);
-      if (document.querySelector("dialog[open]") || document.activeElement?.matches("input, textarea, select")) return;
-      clearInterval(timer);
-      write("sessionStorage", WELCOMED_KEY, "1");
-      setView("welcome");
-    }, 3000);
-    return () => clearInterval(timer);
-  }, []);
-
+  const t = useT();
   return (
     <>
-      <button type="button" onClick={openChat} aria-label="Open chat" className="btn-primary !fixed bottom-4 right-4 z-50 !h-14 !pl-4 !pr-5 shadow-[var(--shadow-lift)] sm:bottom-6 sm:right-6">
+      <button type="button" onClick={() => setOpen(true)} aria-label={t("Open chat", "Buksan ang chat")} className="btn-primary !fixed bottom-4 right-4 z-50 !h-14 !pl-4 !pr-5 shadow-[var(--shadow-lift)] sm:bottom-6 sm:right-6">
         <IconChat className="h-6 w-6" />
         <span className="text-[15px] font-semibold">Chat</span>
       </button>
-      {view === "welcome" && <Welcome onPick={(l) => { pick(l); setView("chat"); }} onClose={() => setView("closed")} />}
-      {view === "chat" && <ChatScreen lang={lang} setLang={pick} messages={messages} setMessages={setMessages} onClose={() => setView("closed")} />}
+      {open && <ChatScreen messages={messages} setMessages={setMessages} onClose={() => setOpen(false)} />}
     </>
   );
 }
 
-function Welcome({ onPick, onClose }: { onPick: (l: Lang) => void; onClose: () => void }) {
-  const dialog = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    const d = dialog.current;
-    if (d && !d.open) d.showModal();
-  }, []);
-  return (
-    <dialog
-      ref={dialog}
-      onClose={onClose}
-      onClick={(e) => e.target === dialog.current && dialog.current?.close()}
-      aria-labelledby="welcome-title"
-      className="m-auto w-[calc(100%-2rem)] max-w-md rounded-3xl bg-paper p-0 text-ink shadow-[var(--shadow-3d-hover)] backdrop:bg-ink/60 backdrop:backdrop-blur-sm"
-    >
-      <div className="p-6 text-center sm:p-8">
-        <h2 id="welcome-title" className="display-title text-3xl">Welcome to Klynstar</h2>
-        <p className="mt-3 text-base">Need help finding supplies? Choose a language to start a chat.</p>
-        <p lang="fil" className="mt-1 text-[15px] text-muted">May hinahanap po ba kayo? Pumili ng wika para magsimula ng chat.</p>
-        <div className="mt-6 grid grid-cols-2 gap-3">
-          {(["en", "tl"] as const).map((l) => (
-            <button key={l} type="button" onClick={() => onPick(l)} className="btn-primary !min-h-14 text-base">{UI[l].name}</button>
-          ))}
-        </div>
-        <button type="button" onClick={() => dialog.current?.close()} className="mt-3 min-h-11 px-4 text-[15px] font-semibold text-moss hover:text-forest">Just browsing</button>
-      </div>
-    </dialog>
-  );
-}
-
 /** Full-screen chat over a see-through, blurred view of the page. */
-function ChatScreen({ lang, setLang, messages, setMessages, onClose }: { lang: Lang; setLang: (l: Lang) => void; messages: Message[]; setMessages: React.Dispatch<React.SetStateAction<Message[]>>; onClose: () => void }) {
+function ChatScreen({ messages, setMessages, onClose }: { messages: Message[]; setMessages: React.Dispatch<React.SetStateAction<Message[]>>; onClose: () => void }) {
   const { openList } = useQuote();
+  const lang = useLang();
   const ui = UI[lang];
   const [text, setText] = useState("");
   const [selected, setSelected] = useState<Product | null>(null);
@@ -157,7 +90,7 @@ function ChatScreen({ lang, setLang, messages, setMessages, onClose }: { lang: L
             <div className="flex items-center gap-1">
               <div className="flex rounded-full bg-white/15 p-1" role="group" aria-label="Language">
                 {(["en", "tl"] as const).map((l) => (
-                  <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} disabled={speech.listening} className={`min-h-10 rounded-full px-3 text-sm font-semibold ${lang === l ? "bg-white text-forest" : "text-white hover:bg-white/15"}`}>{UI[l].name}</button>
+                  <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} disabled={speech.listening} className={`min-h-10 rounded-full px-3 text-sm font-semibold ${lang === l ? "bg-white text-forest" : "text-white hover:bg-white/15"}`}>{LANG_NAMES[l]}</button>
                 ))}
               </div>
               <button type="button" onClick={() => dialog.current?.close()} aria-label={ui.close} className="grid h-12 w-12 place-items-center rounded-full hover:bg-white/15"><IconClose className="h-6 w-6" /></button>

@@ -1,10 +1,82 @@
 [
-  { "q": "Paano mag-order? (How do I order?)", "a": "Browse the catalog, tap “Add to Quote” on the items you need, then open your Quote List and send it via Viber, Messenger, email or the form. We reply with your quotation, stock confirmation and delivery schedule. Walang online payment sa website — orders are confirmed by our team." },
-  { "q": "Bakit walang presyo sa website?", "a": "Our rates depend on quantity, delivery area and current supplier costs, so we send a personal quotation for every order to give you the best deal — lalo na sa bulk. Send your list and we'll reply with your quote." },
-  { "q": "Do you deliver? Magkano ang delivery fee?", "a": "Yes. Delivery is FREE within Metro Manila, including Quezon City, for a single minimum purchase of ₱5,000. We also deliver to Bulacan, Laguna and Cavite with a minimum order amount — message us for details." },
-  { "q": "Do you offer wholesale / bulk rates for sellers?", "a": "Oo naman! Sellers, sari-sari stores and businesses buying in bulk get wholesale rates. Tap “Request bulk quote” on any product or message us your target quantities." },
-  { "q": "Are your quotations VAT-inclusive? Can I get an official receipt?", "a": "Yes, all quotations include 12% VAT and we issue official receipts / invoices for businesses." },
-  { "q": "Gaano katagal valid ang quotation?", "a": "Quotations are valid for 15 days from the date of offer. Quoted rates may change without prior notice and stock is subject to confirmation." },
-  { "q": "What payment methods do you accept?", "a": "Payment terms are as agreed upon — typically cash, bank transfer or e-wallet. Regular business clients may arrange terms. Ask our team when you confirm your order." },
-  { "q": "Wala sa catalog ang kailangan ko. Can you source it?", "a": "Most likely, yes. We're a distributor, so we can source many janitorial and custodial items not listed here. Just tell us what you need in the quote form or via Viber." }
+  {
+    "q": {
+      "en": "How do I order?",
+      "tl": "Paano mag-order?"
+    },
+    "a": {
+      "en": "Browse the catalog, tap “Add to Quote” on the items you need, then open your quote list and send it by Viber, Messenger, email or the form. We reply with your quotation, stock confirmation and delivery schedule. There is no online payment on this website. Our team confirms every order.",
+      "tl": "Tingnan ang catalog, pindutin ang “Idagdag” sa mga kailangan ninyo, tapos buksan ang quote list at i-send sa Viber, Messenger, email o form. Sasagot kami ng quotation, kumpirmasyon ng stock at delivery schedule. Walang online payment sa website. Team namin ang nagkukumpirma ng bawat order."
+    }
+  },
+  {
+    "q": {
+      "en": "Why are there no prices on the website?",
+      "tl": "Bakit walang presyo sa website?"
+    },
+    "a": {
+      "en": "Our rates depend on quantity, delivery area and current supplier costs, so we send a personal quotation for every order to give you the best deal, especially in bulk. Send your list and we'll reply with your quote.",
+      "tl": "Depende ang presyo sa dami, delivery area at kasalukuyang supplier cost, kaya gumagawa kami ng quotation para sa bawat order para makuha ninyo ang pinakamagandang presyo, lalo na kung maramihan. I-send ang list ninyo at sasagutin namin ng quotation."
+    }
+  },
+  {
+    "q": {
+      "en": "Do you deliver? How much is the delivery fee?",
+      "tl": "Nagde-deliver ba kayo? Magkano ang delivery fee?"
+    },
+    "a": {
+      "en": "Yes. Delivery is FREE within Metro Manila, including Quezon City, for a single minimum purchase of ₱5,000. We also deliver to Bulacan, Laguna and Cavite with a minimum order amount. Message us for details.",
+      "tl": "Opo. LIBRE ang delivery sa Metro Manila, kasama ang Quezon City, para sa isang order na ₱5,000 pataas. Nagde-deliver din kami sa Bulacan, Laguna at Cavite na may minimum order amount. I-message kami para sa detalye."
+    }
+  },
+  {
+    "q": {
+      "en": "Do you offer wholesale or bulk rates for sellers?",
+      "tl": "May wholesale o bulk rate ba para sa mga nagtitinda?"
+    },
+    "a": {
+      "en": "Yes! Sellers, sari-sari stores and businesses buying in bulk get wholesale rates. Open a product and request a bulk quote, or message us your target quantities.",
+      "tl": "Opo! May wholesale rate para sa mga nagtitinda, sari-sari store at negosyong bumibili nang maramihan. Buksan ang product at humingi ng bulk quote, o i-message sa amin ang dami na kailangan ninyo."
+    }
+  },
+  {
+    "q": {
+      "en": "Are your quotations VAT-inclusive? Can I get an official receipt?",
+      "tl": "Kasama na ba ang VAT? May official receipt ba?"
+    },
+    "a": {
+      "en": "Yes, all quotations include 12% VAT and we issue official receipts or invoices for businesses.",
+      "tl": "Opo, kasama na ang 12% VAT sa lahat ng quotation at nagbibigay kami ng official receipt o invoice para sa mga negosyo."
+    }
+  },
+  {
+    "q": {
+      "en": "How long is a quotation valid?",
+      "tl": "Gaano katagal valid ang quotation?"
+    },
+    "a": {
+      "en": "Quotations are valid for 15 days from the date of offer. Quoted rates may change without prior notice and stock is subject to confirmation.",
+      "tl": "Valid ang quotation nang 15 araw mula sa petsa nito. Puwedeng magbago ang presyo nang walang paunang abiso at kailangan pang kumpirmahin ang stock."
+    }
+  },
+  {
+    "q": {
+      "en": "What payment methods do you accept?",
+      "tl": "Anong paraan ng pagbabayad ang tinatanggap ninyo?"
+    },
+    "a": {
+      "en": "Payment terms are as agreed upon, typically cash, bank transfer or e-wallet. Regular business clients may arrange terms. Ask our team when you confirm your order.",
+      "tl": "Ayon sa mapagkakasunduan, karaniwang cash, bank transfer o e-wallet. Puwedeng pag-usapan ang terms para sa regular na business clients. Itanong sa team namin kapag kinumpirma ang order."
+    }
+  },
+  {
+    "q": {
+      "en": "The item I need is not in the catalog. Can you source it?",
+      "tl": "Wala sa catalog ang kailangan ko. Mahahanap ba ninyo?"
+    },
+    "a": {
+      "en": "Most likely, yes. We're a distributor, so we can source many janitorial and custodial items not listed here. Tell us what you need in the quote form or by Viber.",
+      "tl": "Malamang, opo. Distributor kami kaya marami kaming mahahanap na gamit panlinis na wala rito. Isulat ang kailangan ninyo sa quote form o sabihin sa Viber."
+    }
+  }
 ]

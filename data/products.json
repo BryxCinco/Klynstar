@@ -13,7 +13,8 @@
       "Yellow"
     ],
     "unit": "pc",
-    "description": "Matibay na nylon broom na may 30-inch steel handle. Built for daily commercial sweeping — hallways, lobbies, warehouses.",
+    "description": "Durable nylon broom with a 30-inch steel handle. Built for daily commercial sweeping in hallways, lobbies and warehouses.",
+    "descriptionTl": "Matibay na nylon na walis na may 30-inch na bakal na hawakan. Para sa araw-araw na pagwawalis sa hallway, lobby at warehouse.",
     "image": "/images/products/p01_00.jpg",
     "in_stock": true,
     "featured": true
@@ -27,7 +28,8 @@
       "Assorted"
     ],
     "unit": "pc",
-    "description": "Everyday nylon broom for homes, stores and small offices. Light, easy to use, sulit.",
+    "description": "Everyday nylon broom for homes, stores and small offices. Light, easy to use and good value.",
+    "descriptionTl": "Pang-araw-araw na nylon na walis para sa bahay, tindahan at maliit na opisina. Magaan, madaling gamitin at sulit.",
     "image": "/images/products/p01_04.jpg",
     "in_stock": true,
     "featured": false
@@ -41,7 +43,8 @@
       "Black"
     ],
     "unit": "pc",
-    "description": "Basic black dustpan with long handle — a staple in every cleaning kit.",
+    "description": "Basic black dustpan with long handle: a staple in every cleaning kit.",
+    "descriptionTl": "Simpleng itim na dustpan na may mahabang hawakan. Kailangan sa bawat gamit panlinis.",
     "image": "/images/products/p01_03.jpg",
     "in_stock": true,
     "featured": false
@@ -58,6 +61,7 @@
     ],
     "unit": "pc",
     "description": "Large-capacity colored dustpan. Great for color-coding cleaning zones.",
+    "descriptionTl": "Malaking dustpan na may kulay. Magandang gamitin kung magkakaiba ang kulay ng gamit sa bawat lugar.",
     "image": "/images/products/p01_02.jpg",
     "in_stock": true,
     "featured": false
@@ -70,6 +74,7 @@
     "colors": [],
     "unit": "set",
     "description": "Heavy-duty nylon broom paired with a matching dustpan. Ready-to-use set for janitorial teams.",
+    "descriptionTl": "Matibay na nylon na walis na may kapares na dustpan. Handa nang gamitin ng janitorial team.",
     "image": "/images/products/p01_01.jpg",
     "in_stock": true,
     "featured": false
@@ -83,7 +88,8 @@
       "Assorted"
     ],
     "unit": "pc",
-    "description": "Round-head cobweb broom para sa ceilings, corners and high walls.",
+    "description": "Round-head cobweb broom for ceilings, corners and high walls.",
+    "descriptionTl": "Bilog na walis pang-agiw para sa kisame, sulok at mataas na dingding.",
     "image": "/images/products/p01_05.jpg",
     "in_stock": true,
     "featured": false
@@ -97,7 +103,8 @@
       "Assorted"
     ],
     "unit": "set",
-    "description": "Compact plastic broom and dustpan set — perfect for counters, desks and small spaces.",
+    "description": "Compact plastic broom and dustpan set: perfect for counters, desks and small spaces.",
+    "descriptionTl": "Maliit na plastic na walis at dustpan. Bagay sa counter, mesa at makitid na lugar.",
     "image": "/images/products/p02_01.jpg",
     "in_stock": true,
     "featured": false
@@ -111,7 +118,8 @@
     ],
     "colors": [],
     "unit": "set",
-    "description": "Rotatable, foldable standing set. No more yuko — sweep and collect while standing.",
+    "description": "Rotatable, foldable standing set. No more bending: sweep and collect while standing.",
+    "descriptionTl": "Naiikot at natutupi na set. Hindi na kailangang yumuko: magwalis at magdakot nang nakatayo.",
     "image": "/images/products/p02_02.jpg",
     "in_stock": true,
     "featured": true
@@ -126,6 +134,7 @@
     ],
     "unit": "set",
     "description": "Upright lobby-style dustpan with plastic broom. Ideal for malls, restaurants and hotels.",
+    "descriptionTl": "Nakatayong dustpan na pang-lobby na may plastic na walis. Bagay sa mall, restaurant at hotel.",
     "image": "/images/products/p02_05.jpg",
     "in_stock": true,
     "featured": false
@@ -138,6 +147,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Heavy-duty upright dustpan with long handle for high-traffic commercial areas.",
+    "descriptionTl": "Matibay na nakatayong dustpan na may mahabang hawakan para sa mataong lugar.",
     "image": "/images/products/p02_03.jpg",
     "in_stock": true,
     "featured": false
@@ -152,6 +162,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Traditional soft broom (walis tambo) for fine dust on tiles and wooden floors.",
+    "descriptionTl": "Tradisyonal na walis tambo para sa pinong alikabok sa tiles at sahig na kahoy.",
     "image": "/images/products/p02_00.jpg",
     "in_stock": true,
     "featured": false
@@ -164,6 +175,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Classic walis tingting for outdoor areas, garden, parking and driveways.",
+    "descriptionTl": "Klasikong walis tingting para sa labas, hardin, parking at driveway.",
     "image": "/images/products/p02_04.jpg",
     "in_stock": true,
     "featured": false
@@ -179,7 +191,8 @@
       "Assorted"
     ],
     "unit": "pc",
-    "description": "Absorbent colored cotton mop head. Color-code by area — kitchen, CR, lobby.",
+    "description": "Absorbent colored cotton mop head. Color-code by area: kitchen, restroom, lobby.",
+    "descriptionTl": "Masipsip na cotton mop head na may kulay. Puwedeng magkakaibang kulay sa kusina, CR at lobby.",
     "image": "/images/products/p03_02.jpg",
     "in_stock": true,
     "featured": false
@@ -196,6 +209,7 @@
     ],
     "unit": "pc",
     "description": "Classic white cotton mop head, highly absorbent for wet mopping.",
+    "descriptionTl": "Klasikong puting cotton mop head na napakasipsip para sa basang pagma-mop.",
     "image": "/images/products/p03_06.jpg",
     "in_stock": true,
     "featured": false
@@ -216,6 +230,7 @@
     ],
     "unit": "pc",
     "description": "Looped ends resist fraying and last longer. Fits most universal clip-type handles.",
+    "descriptionTl": "Naka-loop ang dulo kaya hindi agad nanghihimulmol at mas tumatagal. Kasya sa karamihan ng universal na clip-type na hawakan.",
     "image": "/images/products/p03_04.jpg",
     "in_stock": true,
     "featured": true
@@ -232,7 +247,8 @@
       "White"
     ],
     "unit": "pc",
-    "description": "White loop-end mop head — durable, launderable, fits universal handles.",
+    "description": "White loop-end mop head: durable, launderable, fits universal handles.",
+    "descriptionTl": "Puting loop-end na mop head. Matibay, nalalabhan at kasya sa universal na hawakan.",
     "image": "/images/products/p03_05.jpg",
     "in_stock": true,
     "featured": false
@@ -247,6 +263,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Lightweight aluminum screw-type mop handle, 5 feet.",
+    "descriptionTl": "Magaan na aluminum na hawakan ng mop, screw type, 5 feet.",
     "image": "/images/products/p03_07.jpg",
     "in_stock": true,
     "featured": false
@@ -266,7 +283,8 @@
       "Black"
     ],
     "unit": "pc",
-    "description": "Heavy-duty clip-type aluminum handle in assorted colors — quick mop head changes.",
+    "description": "Heavy-duty clip-type aluminum handle in assorted colors: quick mop head changes.",
+    "descriptionTl": "Matibay na clip-type na aluminum na hawakan sa iba't ibang kulay. Mabilis magpalit ng mop head.",
     "image": "/images/products/p03_03.jpg",
     "in_stock": true,
     "featured": false
@@ -286,6 +304,7 @@
     ],
     "unit": "pc",
     "description": "Extra-sturdy heavy-duty aluminum clip handle for daily commercial mopping.",
+    "descriptionTl": "Mas matibay na aluminum na hawakang may clip para sa araw-araw na pagma-mop.",
     "image": "/images/products/p03_00.jpg",
     "in_stock": true,
     "featured": false
@@ -300,6 +319,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Sturdy wooden mop handle with clip, 5 feet. Budget-friendly and reliable.",
+    "descriptionTl": "Matibay na kahoy na hawakan ng mop na may clip, 5 feet. Abot-kaya at maaasahan.",
     "image": "/images/products/p04_05.jpg",
     "in_stock": true,
     "featured": false
@@ -315,6 +335,7 @@
     "colors": [],
     "unit": "set",
     "description": "Wide dust mop for sweeping large floors fast.",
+    "descriptionTl": "Malapad na dust mop para sa mabilis na pagwawalis ng malalaking sahig.",
     "image": "/images/products/p04_06.jpg",
     "in_stock": true,
     "featured": true
@@ -330,6 +351,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Replacement head for 24-inch and 36-inch dust mops.",
+    "descriptionTl": "Pamalit na ulo para sa 24-inch at 36-inch na dust mop.",
     "image": "/images/products/p04_01.jpg",
     "in_stock": true,
     "featured": false
@@ -342,6 +364,7 @@
     "colors": [],
     "unit": "set",
     "description": "Chenille flat mop with aluminum handle. Grabs dust and hair easily.",
+    "descriptionTl": "Chenille na flat mop na may aluminum na hawakan. Madaling makakuha ng alikabok at buhok.",
     "image": "/images/products/p04_00.jpg",
     "in_stock": true,
     "featured": false
@@ -354,6 +377,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Replacement chenille cloth for the Chenille Miracle Mop.",
+    "descriptionTl": "Pamalit na chenille na tela para sa Chenille Miracle Mop.",
     "image": "/images/products/p04_07.jpg",
     "in_stock": true,
     "featured": false
@@ -365,7 +389,8 @@
     "sizes": [],
     "colors": [],
     "unit": "set",
-    "description": "Microfiber flat mop with aluminum handle — streak-free cleaning on tiles and vinyl.",
+    "description": "Microfiber flat mop with aluminum handle: streak-free cleaning on tiles and vinyl.",
+    "descriptionTl": "Microfiber na flat mop na may aluminum na hawakan. Walang bakas sa tiles at vinyl.",
     "image": "/images/products/p04_09.jpg",
     "in_stock": true,
     "featured": false
@@ -378,6 +403,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Replacement microfiber cloth for the Microfiber Miracle Mop.",
+    "descriptionTl": "Pamalit na microfiber na tela para sa Microfiber Miracle Mop.",
     "image": "/images/products/p04_08.jpg",
     "in_stock": true,
     "featured": false
@@ -392,6 +418,7 @@
     "colors": [],
     "unit": "set",
     "description": "20-inch microfiber dust mop with aluminum frame and handle.",
+    "descriptionTl": "20-inch na microfiber dust mop na may aluminum na frame at hawakan.",
     "image": "/images/products/p04_10.jpg",
     "in_stock": true,
     "featured": false
@@ -406,6 +433,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Replacement 20-inch microfiber refill cloth.",
+    "descriptionTl": "Pamalit na 20-inch na microfiber na tela.",
     "image": "/images/products/p04_03.jpg",
     "in_stock": true,
     "featured": false
@@ -417,7 +445,8 @@
     "sizes": [],
     "colors": [],
     "unit": "set",
-    "description": "Self-wringing flat mop with bucket — no hand washing needed. Wet or dry use.",
+    "description": "Self-wringing flat mop with bucket: no hand washing needed. Wet or dry use.",
+    "descriptionTl": "Flat mop na may balde at sariling pampiga. Hindi na kailangang labhan sa kamay. Puwedeng basa o tuyo.",
     "image": "/images/products/p04_04.jpg",
     "in_stock": true,
     "featured": false
@@ -430,6 +459,7 @@
     "colors": [],
     "unit": "set",
     "description": "Spin mop with bucket for fast, hands-free wringing. Refill heads available.",
+    "descriptionTl": "Spin mop na may balde para sa mabilis na pagpiga nang hindi hinahawakan. May nabibiling pamalit na ulo.",
     "image": "/images/products/p11_07.jpg",
     "in_stock": true,
     "featured": false
@@ -441,7 +471,8 @@
     "sizes": [],
     "colors": [],
     "unit": "pc",
-    "description": "Easy-squeeze sponge mop, great for CRs, kitchens and small offices.",
+    "description": "Easy-squeeze sponge mop, great for restrooms, kitchens and small offices.",
+    "descriptionTl": "Sponge mop na madaling pigain. Bagay sa CR, kusina at maliit na opisina.",
     "image": "/images/products/p05_03.jpg",
     "in_stock": true,
     "featured": false
@@ -453,7 +484,8 @@
     "sizes": [],
     "colors": [],
     "unit": "set",
-    "description": "Tornado spin mop with bucket — practical and space-saving.",
+    "description": "Tornado spin mop with bucket: practical and space-saving.",
+    "descriptionTl": "Tornado spin mop na may balde. Praktikal at hindi kumakain ng espasyo.",
     "image": "/images/products/p11_07.jpg",
     "in_stock": true,
     "featured": false
@@ -469,7 +501,8 @@
       "Assorted"
     ],
     "unit": "pc",
-    "description": "Colored fiberglass floor squeegee for pushing water off tiles, kitchens and CRs.",
+    "description": "Colored fiberglass floor squeegee for pushing water off tiles, kitchens and restrooms.",
+    "descriptionTl": "May kulay na fiberglass na floor squeegee pangtulak ng tubig sa tiles, kusina at CR.",
     "image": "/images/products/p05_01.jpg",
     "in_stock": true,
     "featured": false
@@ -484,6 +517,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Wide 30-inch floor squeegee with aluminum handle for big wet areas.",
+    "descriptionTl": "Malapad na 30-inch na floor squeegee na may aluminum na hawakan para sa malalaking basang lugar.",
     "image": "/images/products/p05_00.jpg",
     "in_stock": true,
     "featured": false
@@ -499,6 +533,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Heavy-duty telescopic aluminum pole for high windows and ceilings.",
+    "descriptionTl": "Matibay na aluminum na poste na humahaba para sa matataas na bintana at kisame.",
     "image": "/images/products/p05_04.jpg",
     "in_stock": true,
     "featured": false
@@ -513,6 +548,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Two-in-one window squeegee with foam washer side.",
+    "descriptionTl": "Dalawa sa isa: window squeegee na may foam na pansabon sa kabilang gilid.",
     "image": "/images/products/p05_02.jpg",
     "in_stock": true,
     "featured": false
@@ -529,6 +565,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Professional stainless steel window squeegee for streak-free glass.",
+    "descriptionTl": "Pang-propesyonal na stainless steel na window squeegee para sa salaming walang bakas.",
     "image": "/images/products/p05_07.jpg",
     "in_stock": true,
     "featured": true
@@ -543,6 +580,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Compact 10-inch window squeegee for glass doors and mirrors.",
+    "descriptionTl": "Maliit na 10-inch na window squeegee para sa glass door at salamin sa dingding.",
     "image": "/images/products/p05_08.jpg",
     "in_stock": true,
     "featured": false
@@ -555,6 +593,7 @@
     "colors": [],
     "unit": "set",
     "description": "Squeegee plus strip washer set for glass doors and storefronts.",
+    "descriptionTl": "Squeegee at strip washer set para sa pintong salamin at harap ng tindahan.",
     "image": "/images/products/p05_06.jpg",
     "in_stock": true,
     "featured": false
@@ -569,6 +608,7 @@
     ],
     "unit": "pc",
     "description": "Heavy-duty cotton duster for shelves, furniture and display areas.",
+    "descriptionTl": "Matibay na cotton duster para sa istante, muwebles at display.",
     "image": "/images/products/p06_01.jpg",
     "in_stock": true,
     "featured": false
@@ -581,6 +621,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Affordable cotton duster for everyday dusting.",
+    "descriptionTl": "Abot-kayang cotton duster para sa araw-araw na pag-aalis ng alikabok.",
     "image": "/images/products/p06_03.jpg",
     "in_stock": true,
     "featured": false
@@ -593,6 +634,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Classic feather duster for delicate surfaces.",
+    "descriptionTl": "Klasikong feather duster para sa maselang gamit.",
     "image": "/images/products/p06_06.jpg",
     "in_stock": true,
     "featured": false
@@ -608,6 +650,7 @@
     ],
     "unit": "pair",
     "description": "Household rubber gloves for washing and cleaning.",
+    "descriptionTl": "Guwantes na goma para sa paghuhugas at paglilinis.",
     "image": "/images/products/p06_02.jpg",
     "in_stock": true,
     "featured": false
@@ -622,6 +665,7 @@
     ],
     "unit": "pair",
     "description": "Thick industrial gloves for heavy cleaning and chemical handling.",
+    "descriptionTl": "Makapal na industrial na guwantes para sa mabigat na paglilinis at paghawak ng kemikal.",
     "image": "/images/products/p06_00.jpg",
     "in_stock": true,
     "featured": false
@@ -634,6 +678,7 @@
     "colors": [],
     "unit": "pair",
     "description": "Knitted cotton gloves with anti-slip dots for better grip.",
+    "descriptionTl": "Knitted na cotton na guwantes na may tuldok na panlaban sa dulas.",
     "image": "/images/products/p06_04.jpg",
     "in_stock": true,
     "featured": false
@@ -646,6 +691,7 @@
     "colors": [],
     "unit": "pair",
     "description": "Basic knitted cotton gloves for general handling.",
+    "descriptionTl": "Simpleng knitted na cotton na guwantes para sa pangkalahatang gamit.",
     "image": "/images/products/p06_05.jpg",
     "in_stock": true,
     "featured": false
@@ -660,6 +706,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Refillable round trigger spray bottle for cleaners and disinfectants.",
+    "descriptionTl": "Bilog na spray bottle na nare-refill para sa panlinis at disinfectant.",
     "image": "/images/products/p07_04.jpg",
     "in_stock": true,
     "featured": true
@@ -676,7 +723,8 @@
       "Green"
     ],
     "unit": "pc",
-    "description": "Clear refillable spray bottle with colored trigger — color-code your solutions.",
+    "description": "Clear refillable spray bottle with colored trigger: color-code your solutions.",
+    "descriptionTl": "Malinaw na spray bottle na nare-refill at may kulay ang trigger. Madaling makilala ang bawat panlinis.",
     "image": "/images/products/p07_01.jpg",
     "in_stock": true,
     "featured": false
@@ -691,6 +739,7 @@
     "colors": [],
     "unit": "pc",
     "description": "1-liter pump bottle for liquid hand soap and alcohol.",
+    "descriptionTl": "1-litrong pump bottle para sa liquid hand soap at alcohol.",
     "image": "/images/products/p07_08.jpg",
     "in_stock": true,
     "featured": false
@@ -705,6 +754,7 @@
     "colors": [],
     "unit": "ream",
     "description": "Penguin steel wool for tough scouring on pots and grills.",
+    "descriptionTl": "Penguin steel wool para sa matinding kuskos sa kaldero at ihawan.",
     "image": "/images/products/p07_07.jpg",
     "in_stock": true,
     "featured": false
@@ -719,6 +769,7 @@
     "colors": [],
     "unit": "dozen",
     "description": "Round stainless steel wool scrubbers, sold per dozen.",
+    "descriptionTl": "Bilog na stainless steel wool na pangkuskos, isang dosena ang bilihan.",
     "image": "/images/products/p07_05.jpg",
     "in_stock": true,
     "featured": false
@@ -731,6 +782,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Durable rubber force cup plunger with wood handle for sinks and drains.",
+    "descriptionTl": "Matibay na gomang plunger na may kahoy na hawakan para sa lababo at drain.",
     "image": "/images/products/p07_00.jpg",
     "in_stock": true,
     "featured": false
@@ -743,6 +795,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Heavy-duty toilet plunger with plastic handle.",
+    "descriptionTl": "Matibay na plunger ng inidoro na may plastic na hawakan.",
     "image": "/images/products/p07_03.jpg",
     "in_stock": true,
     "featured": false
@@ -756,7 +809,8 @@
       "Assorted"
     ],
     "unit": "set",
-    "description": "Toilet brush with matching holder — neat and hygienic.",
+    "description": "Toilet brush with matching holder: neat and hygienic.",
+    "descriptionTl": "Toilet brush na may kasamang lalagyan. Malinis at maayos.",
     "image": "/images/products/p07_06.jpg",
     "in_stock": true,
     "featured": false
@@ -769,6 +823,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Basic toilet brush with square plastic handle.",
+    "descriptionTl": "Simpleng toilet brush na may parisukat na plastic na hawakan.",
     "image": "/images/products/p08_04.jpg",
     "in_stock": true,
     "featured": false
@@ -781,6 +836,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Basic toilet brush with wood handle.",
+    "descriptionTl": "Simpleng toilet brush na may kahoy na hawakan.",
     "image": "/images/products/p08_03.jpg",
     "in_stock": true,
     "featured": false
@@ -796,6 +852,7 @@
     "colors": [],
     "unit": "pc",
     "description": "1-inch thick heavy-duty hand brush for scrubbing tiles and grout.",
+    "descriptionTl": "Matibay na hand brush na 1 inch ang kapal, pangkuskos ng tiles at grout.",
     "image": "/images/products/p08_02.jpg",
     "in_stock": true,
     "featured": false
@@ -810,6 +867,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Handy scrub brush for laundry, floors and everyday scrubbing.",
+    "descriptionTl": "Brush na pangkuskos sa labada, sahig at araw-araw na linis.",
     "image": "/images/products/p08_00.jpg",
     "in_stock": true,
     "featured": false
@@ -824,6 +882,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Small scrub brush for detailed cleaning.",
+    "descriptionTl": "Maliit na brush para sa masinsing paglilinis.",
     "image": "/images/products/p08_01.jpg",
     "in_stock": true,
     "featured": false
@@ -836,6 +895,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Heavy-duty push brush for scrubbing floors, driveways and wet areas.",
+    "descriptionTl": "Matibay na push brush pangkuskos ng sahig, driveway at basang lugar.",
     "image": "/images/products/p08_06.jpg",
     "in_stock": true,
     "featured": false
@@ -850,6 +910,7 @@
     ],
     "unit": "pc",
     "description": "Everyday push brush in assorted colors.",
+    "descriptionTl": "Pang-araw-araw na push brush sa iba't ibang kulay.",
     "image": "/images/products/p08_05.jpg",
     "in_stock": true,
     "featured": false
@@ -867,6 +928,7 @@
     ],
     "unit": "pc",
     "description": "Soft franella for wiping, polishing and dusting.",
+    "descriptionTl": "Malambot na pranela para sa pagpunas, pagpapakintab at pag-aalis ng alikabok.",
     "image": "/images/products/p09_05.jpg",
     "in_stock": true,
     "featured": false
@@ -889,7 +951,8 @@
       "White"
     ],
     "unit": "pc",
-    "description": "Lint-free microfiber cloth in 8 colors — perfect for color-coded cleaning.",
+    "description": "Lint-free microfiber cloth in 8 colors: perfect for color-coded cleaning.",
+    "descriptionTl": "Microfiber na tela na walang himulmol, sa 8 kulay. Bagay kung magkakaiba ang kulay ng gamit sa bawat lugar.",
     "image": "/images/products/p09_10.jpg",
     "in_stock": true,
     "featured": true
@@ -902,6 +965,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Premium 3M microfiber for glass, stainless and electronics.",
+    "descriptionTl": "Premium na 3M microfiber para sa salamin, stainless at electronics.",
     "image": "/images/products/p09_03.jpg",
     "in_stock": true,
     "featured": false
@@ -917,7 +981,8 @@
       "Colored"
     ],
     "unit": "bundle",
-    "description": "Colored round cloth rugs (basahan), sold per bundle.",
+    "description": "Colored round cloth rugs, sold per bundle.",
+    "descriptionTl": "May kulay na bilog na basahan, isang bundle ang bilihan.",
     "image": "/images/products/p09_08.jpg",
     "in_stock": true,
     "featured": false
@@ -933,7 +998,8 @@
       "White"
     ],
     "unit": "bundle",
-    "description": "White round cloth rugs (basahan), sold per bundle.",
+    "description": "White round cloth rugs, sold per bundle.",
+    "descriptionTl": "Puting bilog na basahan, isang bundle ang bilihan.",
     "image": "/images/products/p09_07.jpg",
     "in_stock": true,
     "featured": false
@@ -946,6 +1012,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Super-absorbent chamois for cars, glass and fine surfaces.",
+    "descriptionTl": "Napakasipsip na chamois para sa sasakyan, salamin at maselang gamit.",
     "image": "/images/products/p09_02.jpg",
     "in_stock": true,
     "featured": false
@@ -959,7 +1026,8 @@
       "Assorted"
     ],
     "unit": "pc",
-    "description": "Absorbent cotton doormat for entrances and CRs.",
+    "description": "Absorbent cotton doormat for entrances and restrooms.",
+    "descriptionTl": "Masipsip na cotton na doormat para sa pasukan at CR.",
     "image": "/images/products/p09_04.jpg",
     "in_stock": true,
     "featured": false
@@ -979,6 +1047,7 @@
     ],
     "unit": "pc",
     "description": "Durable Orocan plastic pail in multiple sizes.",
+    "descriptionTl": "Matibay na Orocan na plastic na timba sa iba't ibang laki.",
     "image": "/images/products/p09_09.jpg",
     "in_stock": true,
     "featured": false
@@ -992,7 +1061,8 @@
       "Black"
     ],
     "unit": "pc",
-    "description": "Heavy black plastic pail (timba) for general use.",
+    "description": "Heavy black plastic pail for general use.",
+    "descriptionTl": "Matibay na itim na plastic na timba para sa pangkalahatang gamit.",
     "image": "/images/products/p09_01.jpg",
     "in_stock": true,
     "featured": false
@@ -1006,7 +1076,8 @@
       "Assorted"
     ],
     "unit": "pc",
-    "description": "Plastic dipper for CRs and wash areas.",
+    "description": "Plastic dipper for restrooms and wash areas.",
+    "descriptionTl": "Plastic na tabo para sa CR at hugasan.",
     "image": "/images/products/p10_04.jpg",
     "in_stock": true,
     "featured": false
@@ -1026,6 +1097,7 @@
     ],
     "unit": "pc",
     "description": "Floor machine pads for stripping, scrubbing, buffing and polishing.",
+    "descriptionTl": "Mga pad ng floor machine para sa stripping, scrubbing, buffing at polishing.",
     "image": "/images/products/p10_00.jpg",
     "in_stock": true,
     "featured": true
@@ -1045,7 +1117,8 @@
       "White (Polishing)"
     ],
     "unit": "pc",
-    "description": "Genuine 3M floor pads — longer-lasting performance for pro floor care.",
+    "description": "Genuine 3M floor pads: longer-lasting performance for pro floor care.",
+    "descriptionTl": "Tunay na 3M floor pads. Mas tumatagal para sa propesyonal na pag-aalaga ng sahig.",
     "image": "/images/products/p10_06.jpg",
     "in_stock": true,
     "featured": false
@@ -1060,6 +1133,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Pad driver/holder for 16-inch floor machines.",
+    "descriptionTl": "Pad driver o holder para sa 16-inch na floor machine.",
     "image": "/images/products/p10_01.jpg",
     "in_stock": true,
     "featured": false
@@ -1074,6 +1148,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Nylon scrub brush for 16-inch polisher machines.",
+    "descriptionTl": "Nylon na brush pangkuskos para sa 16-inch na polisher.",
     "image": "/images/products/p10_02.jpg",
     "in_stock": true,
     "featured": false
@@ -1086,6 +1161,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Metal clutch plate/bracket for floor machine brushes and pad holders.",
+    "descriptionTl": "Metal na clutch plate o bracket para sa brush at pad holder ng floor machine.",
     "image": "/images/products/p10_03.jpg",
     "in_stock": true,
     "featured": false
@@ -1098,6 +1174,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Scraper with wood handle for gum, wax build-up and stubborn dirt.",
+    "descriptionTl": "Pangkayod na may kahoy na hawakan para sa bubble gum, naipong wax at kapit na dumi.",
     "image": "/images/products/p10_09.jpg",
     "in_stock": true,
     "featured": false
@@ -1110,6 +1187,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Heavy-duty scraper for tough removal jobs.",
+    "descriptionTl": "Matibay na pangkayod para sa mahirap tanggaling dumi.",
     "image": "/images/products/p10_10.jpg",
     "in_stock": true,
     "featured": false
@@ -1124,6 +1202,7 @@
     "colors": [],
     "unit": "bundle",
     "description": "Green scouring pads for dishwashing and kitchen cleaning.",
+    "descriptionTl": "Berdeng scouring pad para sa paghuhugas ng pinggan at paglilinis ng kusina.",
     "image": "/images/products/p11_04.jpg",
     "in_stock": true,
     "featured": false
@@ -1136,6 +1215,7 @@
     "colors": [],
     "unit": "pc",
     "description": "3M Scotch-Brite 105 general-purpose scouring pad.",
+    "descriptionTl": "3M Scotch-Brite 105 na scouring pad para sa pangkalahatang gamit.",
     "image": "/images/products/p11_02.jpg",
     "in_stock": true,
     "featured": false
@@ -1147,7 +1227,8 @@
     "sizes": [],
     "colors": [],
     "unit": "pc",
-    "description": "Sponge plus scouring pad in one — 3M quality.",
+    "description": "Sponge plus scouring pad in one: 3M quality.",
+    "descriptionTl": "Espongha at scouring pad sa isa, kalidad ng 3M.",
     "image": "/images/products/p11_05.jpg",
     "in_stock": true,
     "featured": false
@@ -1160,6 +1241,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Utility belt bag to keep spray bottles and tools on hand.",
+    "descriptionTl": "Belt bag para laging abot-kamay ang spray bottle at mga gamit.",
     "image": "/images/products/p11_01.jpg",
     "in_stock": true,
     "featured": false
@@ -1174,6 +1256,7 @@
     ],
     "unit": "pair",
     "description": "Waterproof rubber boots for wet-area cleaning crews.",
+    "descriptionTl": "Botang goma na hindi pinapasok ng tubig para sa mga naglilinis ng basang lugar.",
     "image": "/images/products/p11_03.jpg",
     "in_stock": true,
     "featured": false
@@ -1188,6 +1271,7 @@
     ],
     "unit": "pc",
     "description": "A-type caution sign: Wet Floor / Cleaning in Progress.",
+    "descriptionTl": "A-type na babala: Wet Floor / Cleaning in Progress.",
     "image": "/images/products/p11_00.jpg",
     "in_stock": true,
     "featured": true
@@ -1205,6 +1289,7 @@
     ],
     "unit": "pc",
     "description": "Tall cone-type caution sign, highly visible.",
+    "descriptionTl": "Mataas na cone-type na babala na madaling makita.",
     "image": "/images/products/p11_06.jpg",
     "in_stock": true,
     "featured": false
@@ -1220,7 +1305,8 @@
       "Yellow"
     ],
     "unit": "set",
-    "description": "Mop bucket with down-press wringer and wheels — 36-liter capacity.",
+    "description": "Mop bucket with down-press wringer and wheels: 36-liter capacity.",
+    "descriptionTl": "Balde ng mop na may pampigang idinidiin at may gulong. 36 litro ang laman.",
     "image": "/images/products/p12_00.jpg",
     "in_stock": true,
     "featured": false
@@ -1235,6 +1321,7 @@
     ],
     "unit": "set",
     "description": "Rubbermaid commercial mop bucket and wringer.",
+    "descriptionTl": "Rubbermaid na balde at pampiga ng mop na pang-komersyal.",
     "image": "/images/products/p12_01.jpg",
     "in_stock": true,
     "featured": false
@@ -1246,7 +1333,8 @@
     "sizes": [],
     "colors": [],
     "unit": "set",
-    "description": "All-in-one janitorial cart with vinyl bag — for hotels, malls, hospitals.",
+    "description": "All-in-one janitorial cart with vinyl bag: for hotels, malls, hospitals.",
+    "descriptionTl": "Kumpletong janitorial cart na may vinyl na bag para sa hotel, mall at ospital.",
     "image": "/images/products/p12_02.jpg",
     "in_stock": true,
     "featured": true
@@ -1267,6 +1355,7 @@
     ],
     "unit": "pack",
     "description": "Black trash bags, 100 pcs per pack. Five sizes.",
+    "descriptionTl": "Itim na trash bag, 100 piraso bawat pack. Limang laki.",
     "image": "/images/products/p12_03.jpg",
     "in_stock": true,
     "featured": true
@@ -1288,6 +1377,7 @@
     ],
     "unit": "pack",
     "description": "Clear or colored trash bags for waste segregation, 100 pcs per pack.",
+    "descriptionTl": "Malinaw o may kulay na trash bag para sa paghihiwalay ng basura, 100 piraso bawat pack.",
     "image": "/images/products/p12_05.jpg",
     "in_stock": true,
     "featured": false
@@ -1302,6 +1392,7 @@
     ],
     "unit": "pc",
     "description": "Oval plastic trash bin for offices and homes.",
+    "descriptionTl": "Oval na plastic na basurahan para sa opisina at bahay.",
     "image": "/images/products/p12_06.jpg",
     "in_stock": true,
     "featured": false
@@ -1319,6 +1410,7 @@
     ],
     "unit": "pc",
     "description": "Large wheeled garbage bin for buildings and outdoor collection.",
+    "descriptionTl": "Malaking basurahang may gulong para sa gusali at koleksyon sa labas.",
     "image": "/images/products/p13_00.jpg",
     "in_stock": true,
     "featured": false
@@ -1333,6 +1425,7 @@
     "colors": [],
     "unit": "pc",
     "description": "50-liter swing-lid garbage bin.",
+    "descriptionTl": "50-litrong basurahan na may takip na umuugoy.",
     "image": "/images/products/p13_01.jpg",
     "in_stock": true,
     "featured": false
@@ -1349,6 +1442,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Swing-lid garbage bins in three compact sizes.",
+    "descriptionTl": "Basurahang may takip na umuugoy, sa tatlong maliliit na laki.",
     "image": "/images/products/p13_02.jpg",
     "in_stock": true,
     "featured": false
@@ -1367,7 +1461,8 @@
     ],
     "colors": [],
     "unit": "pc",
-    "description": "Stainless steel pedal bin — sleek for lobbies, clinics and kitchens.",
+    "description": "Stainless steel pedal bin: sleek for lobbies, clinics and kitchens.",
+    "descriptionTl": "Stainless na basurahang tinatapakan. Magandang tingnan sa lobby, klinika at kusina.",
     "image": "/images/products/p13_03.jpg",
     "in_stock": true,
     "featured": false
@@ -1383,6 +1478,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Commercial wheeled waste container for condos, malls and factories.",
+    "descriptionTl": "Pang-komersyal na lalagyan ng basura na may gulong para sa condo, mall at pabrika.",
     "image": "/images/products/p13_04.jpg",
     "in_stock": true,
     "featured": false
@@ -1400,6 +1496,7 @@
     ],
     "unit": "set",
     "description": "Hooded segregation bins for biodegradable, recyclable and residual waste.",
+    "descriptionTl": "Mga basurahang may takip para sa nabubulok, nare-recycle at natitirang basura.",
     "image": "/images/products/p13_07.jpg",
     "in_stock": true,
     "featured": false
@@ -1414,6 +1511,7 @@
     "colors": [],
     "unit": "case",
     "description": "Bathroom tissue, 48 rolls per case.",
+    "descriptionTl": "Tissue sa banyo, 48 rolls bawat case.",
     "image": "/images/products/p13_05.jpg",
     "in_stock": true,
     "featured": false
@@ -1428,6 +1526,7 @@
     "colors": [],
     "unit": "box",
     "description": "Jumbo roll tissue for commercial dispensers.",
+    "descriptionTl": "Jumbo roll na tissue para sa pang-komersyal na dispenser.",
     "image": "/images/products/p13_05.jpg",
     "in_stock": true,
     "featured": true
@@ -1442,6 +1541,7 @@
     "colors": [],
     "unit": "box",
     "description": "Hand towel rolls for washroom dispensers.",
+    "descriptionTl": "Hand towel rolls para sa dispenser sa banyo.",
     "image": "/images/products/p13_05.jpg",
     "in_stock": true,
     "featured": false
@@ -1456,6 +1556,7 @@
     "colors": [],
     "unit": "box",
     "description": "Interfolded paper towels for washrooms and pantries.",
+    "descriptionTl": "Interfolded na paper towel para sa banyo at pantry.",
     "image": "/images/products/p13_05.jpg",
     "in_stock": true,
     "featured": false
@@ -1470,7 +1571,8 @@
     ],
     "colors": [],
     "unit": "pc",
-    "description": "Flatform pushcart for moving supplies and heavy loads.",
+    "description": "Platform pushcart for moving supplies and heavy loads.",
+    "descriptionTl": "Platform na pushcart para sa paglipat ng supplies at mabibigat na karga.",
     "image": "/images/products/p13_06.jpg",
     "in_stock": true,
     "featured": false
@@ -1485,6 +1587,7 @@
     "colors": [],
     "unit": "unit",
     "description": "16-inch floor polisher machine for scrubbing and buffing.",
+    "descriptionTl": "16-inch na floor polisher para sa pagkuskos at pagpapakintab.",
     "image": "/images/products/p14_01.jpg",
     "in_stock": true,
     "featured": true
@@ -1499,7 +1602,8 @@
     ],
     "colors": [],
     "unit": "unit",
-    "description": "Ridgid wet & dry vacuum — sucks up water, dust and debris.",
+    "description": "Ridgid wet & dry vacuum: sucks up water, dust and debris.",
+    "descriptionTl": "Ridgid na wet at dry vacuum. Hinihigop ang tubig, alikabok at kalat.",
     "image": "/images/products/p14_00.jpg",
     "in_stock": true,
     "featured": false
@@ -1512,6 +1616,7 @@
     "colors": [],
     "unit": "pc",
     "description": "Entrance floor matting to trap dirt at the door. Sizes as per request.",
+    "descriptionTl": "Matting sa pasukan na sumasalo ng dumi sa pinto. Ayon sa hiling ang sukat.",
     "image": "/images/products/p14_02.jpg",
     "in_stock": true,
     "featured": false
@@ -1523,7 +1628,8 @@
     "sizes": [],
     "colors": [],
     "unit": "pc",
-    "description": "Anti-slip rubber mat for kitchens, CRs and wet areas.",
+    "description": "Anti-slip rubber mat for kitchens, restrooms and wet areas.",
+    "descriptionTl": "Gomang banig na hindi madulas para sa kusina, CR at basang lugar.",
     "image": "/images/products/p14_03.jpg",
     "in_stock": true,
     "featured": false

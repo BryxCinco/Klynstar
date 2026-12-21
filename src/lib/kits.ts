@@ -1,8 +1,9 @@
 import kitsData from "../../data/kits.json";
+import type { Both } from "./lang";
 import { getProduct, type Product } from "./products";
 
 export type KitItem = { id: string; size?: string; color?: string; qty: number };
-export type Kit = { id: string; name: string; for: string; items: KitItem[] };
+export type Kit = { id: string; name: Both; for: Both; items: KitItem[] };
 export type Line = { product: Product; size?: string; color?: string; qty: number };
 
 export const kits = kitsData as Kit[];

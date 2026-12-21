@@ -9,6 +9,7 @@ export type Product = {
   colors: string[];
   unit: string;
   description: string;
+  descriptionTl: string;
   /** Path inside /public (e.g. "/images/products/broom.jpg"). Empty = illustrated placeholder. */
   image: string;
   in_stock: boolean;

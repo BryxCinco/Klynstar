@@ -1,4 +1,5 @@
 import { siteConfig } from "@/config/siteConfig";
+import type { Lang } from "./lang";
 
 export type QuoteItem = {
   key: string;
@@ -32,9 +33,9 @@ export function itemKey(id: string, size?: string, color?: string) {
   return [id, size ?? "", color ?? ""].join("|");
 }
 
-export function buildQuoteMessage(items: QuoteItem[], c: Customer = {}) {
+export function buildQuoteMessage(items: QuoteItem[], c: Customer = {}, lang: Lang = "en") {
   const lines: string[] = [];
-  lines.push(`Hi ${siteConfig.name}! Pa-quote po ng mga sumusunod:`);
+  lines.push(`Hi ${siteConfig.name}! ${lang === "tl" ? "Pa-quote po ng mga sumusunod" : "Please send a quote for the following"}:`);
   lines.push("");
   items.forEach((it, i) => {
     const opts = [it.size, it.color].filter(Boolean).join(", ");
@@ -59,7 +60,7 @@ export function buildQuoteMessage(items: QuoteItem[], c: Customer = {}) {
     lines.push(`Notes: ${c.message}`);
   }
   lines.push("");
-  lines.push("Salamat po!");
+  lines.push(lang === "tl" ? "Salamat po!" : "Thank you!");
   return lines.join("\n");
 }
 

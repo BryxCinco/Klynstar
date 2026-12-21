@@ -1,5 +1,5 @@
 [
-  { "id": "office", "name": "Office kit", "for": "For an office with about 30 to 50 people", "items": [
+  { "id": "office", "name": {"en": "Office kit", "tl": "Office kit"}, "for": {"en": "For an office with about 30 to 50 people", "tl": "Para sa opisinang may mga 30 hanggang 50 tao"}, "items": [
     { "id": "jumbo-tissue-roll-12-rolls-box", "qty": 1 },
     { "id": "interfolded-paper-towel-30-box", "qty": 1 },
     { "id": "trash-bags-black-100s-pack", "size": "M 22x24in", "qty": 2 },
@@ -10,7 +10,7 @@
     { "id": "microfiber-cloth-40-x-40cm", "color": "Blue", "qty": 6 },
     { "id": "wet-floor-sign-a-type", "qty": 1 }
   ] },
-  { "id": "restaurant", "name": "Restaurant kit", "for": "For kitchens, dining areas and canteens", "items": [
+  { "id": "restaurant", "name": {"en": "Restaurant kit", "tl": "Restaurant kit"}, "for": {"en": "For kitchens, dining areas and canteens", "tl": "Para sa kusina, kainan at canteen"}, "items": [
     { "id": "floor-squeegee-22in-colored-fiberglass", "qty": 2 },
     { "id": "heavy-duty-push-brush", "qty": 1 },
     { "id": "scouring-pad-10pcs-bundle", "qty": 3 },
@@ -21,7 +21,7 @@
     { "id": "segregation-bin-hooded", "color": "Green", "qty": 1 },
     { "id": "wet-floor-sign-a-type", "qty": 2 }
   ] },
-  { "id": "hotel", "name": "Hotel housekeeping kit", "for": "For one housekeeping team in a hotel or resort", "items": [
+  { "id": "hotel", "name": {"en": "Hotel housekeeping kit", "tl": "Hotel housekeeping kit"}, "for": {"en": "For one housekeeping team in a hotel or resort", "tl": "Para sa isang housekeeping team sa hotel o resort"}, "items": [
     { "id": "janitorial-cart-with-vinyl-bag", "qty": 1 },
     { "id": "tissue-roll-48-rolls-case", "qty": 2 },
     { "id": "trash-bags-clear-colored-100s-pack", "size": "S 18x20in", "color": "Clear", "qty": 3 },
@@ -32,7 +32,7 @@
     { "id": "microfiber-dust-mop-20in", "qty": 1 },
     { "id": "rubber-gloves", "color": "Yellow", "qty": 4 }
   ] },
-  { "id": "restroom", "name": "Restroom kit", "for": "For setting up or restocking two restrooms", "items": [
+  { "id": "restroom", "name": {"en": "Restroom kit", "tl": "Kit para sa CR"}, "for": {"en": "For setting up or restocking two restrooms", "tl": "Para sa pag-aayos o pagdagdag ng gamit sa dalawang CR"}, "items": [
     { "id": "jumbo-tissue-roll-12-rolls-box", "qty": 1 },
     { "id": "hand-soap-dispenser-1l", "qty": 2 },
     { "id": "toilet-brush-with-holder", "qty": 2 },

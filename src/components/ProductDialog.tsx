@@ -4,12 +4,14 @@ import { useEffect, useRef } from "react";
 import { siteConfig } from "@/config/siteConfig";
 import { getCategory, type Product } from "@/lib/products";
 import { viberShareLink } from "@/lib/quote";
+import { useT } from "./Language";
 import { ProductArt } from "./ProductArt";
 import { AddToQuotePanel } from "./AddToQuote";
 import { IconClose, IconTag, IconViber } from "./Icons";
 
 /** Product details in a native <dialog> — keeps the whole site on one scroll. */
 export function ProductDialog({ product, onClose }: { product: Product | null; onClose: () => void }) {
+  const t = useT();
   const ref = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -21,7 +23,7 @@ export function ProductDialog({ product, onClose }: { product: Product | null; o
 
   const cat = product ? getCategory(product.category) : null;
   const bulkMsg = product
-    ? `Hi ${siteConfig.name}! Pa-quote po ng bulk order for: ${product.name}${product.sizes.length ? ` (${product.sizes.join(" / ")})` : ""}. Quantity: ___ . Salamat po!`
+    ? `Hi ${siteConfig.name}! ${t("Please send a bulk quote for", "Pa-quote po ng bulk order para sa")}: ${product.name}${product.sizes.length ? ` (${product.sizes.join(" / ")})` : ""}. ${t("Quantity: ___ . Thank you!", "Dami: ___ . Salamat po!")}`
     : "";
 
   return (
@@ -36,7 +38,7 @@ export function ProductDialog({ product, onClose }: { product: Product | null; o
         <div className="flex max-h-[92dvh] flex-col">
           <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-3 sm:px-6">
             <p className="truncate text-[14px] font-medium text-moss">{cat?.name}</p>
-            <button type="button" onClick={onClose} className="grid h-11 w-11 shrink-0 place-items-center rounded-lg text-forest hover:bg-cream" aria-label="Close">
+            <button type="button" onClick={onClose} className="grid h-11 w-11 shrink-0 place-items-center rounded-lg text-forest hover:bg-cream" aria-label={t("Close", "Isara")}>
               <IconClose className="h-6 w-6" />
             </button>
           </div>
@@ -44,11 +46,11 @@ export function ProductDialog({ product, onClose }: { product: Product | null; o
             <ProductArt product={product} pad="p-[6%]" sizes="(max-width: 640px) 100vw, 360px" className="aspect-[4/3] rounded-xl sm:aspect-square" />
             <div>
               <h2 id="pd-title" className="display-title text-[28px] font-semibold leading-tight sm:text-3xl">{product.name}</h2>
-              <p className="mt-2 text-[15px] leading-relaxed text-muted">{product.description}</p>
-              <p className="mt-3 inline-block rounded-md bg-cream px-2.5 py-1 text-[13px] text-muted shadow-[var(--shadow-inset)]">Sold per {product.unit}</p>
+              <p className="mt-2 text-[15px] leading-relaxed text-muted">{t(product.description, product.descriptionTl)}</p>
+              <p className="mt-3 inline-block rounded-md bg-cream px-2.5 py-1 text-[13px] text-muted shadow-[var(--shadow-inset)]">{t("Sold per", "Bilihan: kada")} {product.unit}</p>
               <div className="mt-5"><AddToQuotePanel product={product} onAdded={onClose} /></div>
               <a href={viberShareLink(bulkMsg)} className="mt-4 flex items-center gap-2 text-sm font-bold text-moss hover:text-forest">
-                <IconTag className="h-4 w-4" /> Bulk order? Request a bulk quote via <IconViber className="h-4 w-4" /> Viber
+                <IconTag className="h-4 w-4" /> {t("Bulk order? Request a bulk quote via", "Maramihan? Humingi ng bulk quote sa")} <IconViber className="h-4 w-4" /> Viber
               </a>
             </div>
           </div>
