@@ -1,37 +1,44 @@
 "use client";
 
-import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { siteConfig } from "@/config/siteConfig";
-import { buildQuoteMessage, mailtoLink, viberShareLink, type Customer } from "@/lib/quote";
+import { buildQuoteMessage, gmailLink, mailtoLink, viberChatLink, type Customer } from "@/lib/quote";
 import { useQuote } from "./QuoteProvider";
 import { ProductArt } from "./ProductArt";
 import { getProduct } from "@/lib/products";
 import { IconCheck, IconList, IconMail, IconMessenger, IconMinus, IconPlus, IconTrash, IconViber } from "./Icons";
 
-type Status = { kind: "idle" | "sending" | "sent" | "error" | "copied"; msg?: string };
+const BUSINESS_TYPES = ["Office or building", "Hotel or resort", "Restaurant or canteen", "School", "Clinic or hospital", "Cleaning or manpower agency", "Seller or store", "Condo or property management", "Factory or warehouse", "Other"];
+const FREQUENCIES = ["One-time order", "Weekly", "Monthly", "Quarterly", "Not sure yet"];
+
+type Status = { kind: "idle" | "sending" | "sent" | "error"; msg?: string };
 
 export function QuoteView() {
-  const { items, ready, setQty, remove, clear } = useQuote();
-  const [c, setC] = useState<Customer>({});
+  const { items, ready, setQty, remove, clear, closeList } = useQuote();
+  const [c, setC] = useState<Customer>({ buyer: "business" });
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const [errors, setErrors] = useState<Record<string, string>>({});
+  const [choosing, setChoosing] = useState(false);
+  const sendRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (!choosing) return;
+    sendRef.current?.focus({ preventScroll: true });
+    sendRef.current?.scrollIntoView({ block: "start" });
+  }, [choosing]);
 
   const message = buildQuoteMessage(items, c);
-  const update = (k: keyof Customer) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setC((v) => ({ ...v, [k]: e.target.value }));
-
-  const copy = async () => {
-    try {
-      await navigator.clipboard.writeText(message);
-      setStatus({ kind: "copied", msg: "Copied! I-paste mo lang sa chat." });
-    } catch {
-      setStatus({ kind: "error", msg: "Couldn't copy automatically — please select the text manually." });
-    }
+  // Closing the dialog returns focus to its opener, so scroll to the catalog only after that.
+  const browse = () => {
+    closeList();
+    setTimeout(() => document.getElementById("products")?.scrollIntoView(), 50);
   };
+  const isBusiness = c.buyer !== "personal";
+  const update = (k: keyof Customer) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => setC((v) => ({ ...v, [k]: e.target.value }));
 
   const validate = () => {
     const e: Record<string, string> = {};
-    if (!c.name?.trim()) e.name = "Please enter your name.";
+    if (isBusiness && !c.business?.trim()) e.business = "Please enter your company name, or choose Personal.";
+    if (!c.name?.trim()) e.name = isBusiness ? "Please enter a contact person." : "Please enter your name.";
     if (!c.phone?.trim() || c.phone.replace(/\D/g, "").length < 7) e.phone = "Please enter a valid contact number.";
     if (c.email && !/^\S+@\S+\.\S+$/.test(c.email)) e.email = "Please check your email address.";
     if (!items.length && !c.message?.trim()) e.message = "Add products to your list, or tell us what you need here.";
@@ -43,8 +50,8 @@ export function QuoteView() {
     ev.preventDefault();
     if (!validate()) return;
     if (!siteConfig.formEndpoint) {
-      window.location.assign(mailtoLink(message));
-      setStatus({ kind: "sent", msg: "Your email app opened with the quote ready — just tap Send." });
+      // No form backend: the customer sends the request themselves, so let them pick a way that works on their device.
+      setChoosing(true);
       return;
     }
     setStatus({ kind: "sending" });
@@ -63,11 +70,11 @@ export function QuoteView() {
   };
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:gap-12">
+    <div className="grid gap-8 lg:grid-cols-[1.1fr_1fr]">
       {/* LIST */}
       <section aria-labelledby="list-h">
         <div className="flex items-center justify-between">
-          <h2 id="list-h" className="display-title text-2xl">Your list {ready && items.length > 0 && <span className="text-moss">({items.length})</span>}</h2>
+          <h3 id="list-h" className="display-title text-2xl">Your list {ready && items.length > 0 && <span className="text-moss">({items.length})</span>}</h3>
           {items.length > 0 && <button type="button" onClick={clear} className="min-h-10 text-sm font-semibold text-muted hover:text-forest">Clear all</button>}
         </div>
 
@@ -78,7 +85,7 @@ export function QuoteView() {
             <IconList className="mx-auto h-10 w-10 text-sage" />
             <p className="mt-3 font-display text-2xl text-forest">Empty pa ang list mo</p>
             <p className="mx-auto mt-1 max-w-xs text-muted">Browse the catalog and tap “Add to Quote”. Or just tell us what you need in the form.</p>
-            <Link href="/#products" className="btn-primary mt-5">Browse products</Link>
+            <button type="button" onClick={browse} className="btn-primary mt-5">Browse products</button>
           </div>
         ) : (
           <ul className="card-3d mt-4 divide-y divide-line">
@@ -106,30 +113,63 @@ export function QuoteView() {
           </ul>
         )}
 
-        <div className="card-3d mt-6 p-5">
-          <p className="font-semibold text-forest">Quick send — no form needed</p>
-          <p className="mt-1 text-sm text-muted">Fill in your name & number on the form for faster processing, then send your list through:</p>
-          <div className="mt-4 grid gap-2 sm:grid-cols-3">
-            <a href={viberShareLink(message)} className="btn bg-[#7360F2] text-white hover:bg-[#6450e6]"><IconViber className="h-5 w-5" /> Viber</a>
-            <a href={siteConfig.messaging.messenger} target="_blank" rel="noopener noreferrer" onClick={copy} className="btn bg-[#0A7CFF] text-white hover:bg-[#0a6fe6]"><IconMessenger className="h-5 w-5" /> Messenger</a>
-            <a href={mailtoLink(message)} className="btn-secondary"><IconMail className="h-5 w-5" /> Email</a>
-          </div>
-          <p className="mt-3 text-[13px] text-muted">Messenger: we copy your list automatically — just paste it in the chat.</p>
-          <button type="button" onClick={copy} className="mt-2 min-h-10 text-sm font-semibold text-moss hover:text-forest">Copy list as text</button>
-        </div>
+        {items.length > 0 && !choosing && <div className="card-3d mt-6 p-5">
+          <p className="font-semibold text-forest">Quick send, no form needed</p>
+          <p className="mt-1 text-sm text-muted">Send your list straight to us through:</p>
+          <SendOptions message={message} />
+        </div>}
       </section>
 
       {/* FORM */}
-      <section aria-labelledby="form-h" className="lg:sticky lg:top-32 lg:self-start">
-        <form onSubmit={submit} noValidate className="card-3d p-5 sm:p-7">
-          <h2 id="form-h" className="display-title text-2xl">Send quote request</h2>
+      <section aria-labelledby="form-h">
+        {choosing && (
+          <div className="card-3d p-5 sm:p-7">
+            <h3 ref={sendRef} tabIndex={-1} className="display-title scroll-mt-6 text-2xl focus:outline-none">One last step: send it to us</h3>
+            <p className="mt-1 text-sm text-muted">Your request is ready but not sent yet. Choose how to send it.</p>
+            <SendOptions message={message} />
+            <label htmlFor="quote-text" className="label mt-5">Your request</label>
+            <textarea id="quote-text" readOnly rows={9} value={message} onFocus={(e) => e.target.select()} className="field py-3" />
+            <button type="button" onClick={() => setChoosing(false)} className="mt-3 min-h-10 text-sm font-semibold text-moss hover:text-forest">Edit my details</button>
+          </div>
+        )}
+        <form onSubmit={submit} noValidate hidden={choosing} className="card-3d p-5 sm:p-7">
+          <h3 id="form-h" className="display-title text-2xl">Send quote request</h3>
           <p className="mt-1 text-sm text-muted">We&apos;ll reply with your quotation and delivery schedule within business hours.</p>
           <div className="mt-6 grid gap-4">
-            <Field id="name" label="Your name *" error={errors.name}>
+            <fieldset>
+              <legend className="label">This quote is for</legend>
+              <div className="grid grid-cols-2 gap-1 rounded-full bg-cream p-1">
+                {(["business", "personal"] as const).map((b) => (
+                  <label key={b} className={`relative grid min-h-11 cursor-pointer place-items-center rounded-full text-[15px] font-semibold transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-moss ${c.buyer === b ? "bg-forest text-white" : "text-muted hover:text-ink"}`}>
+                    <input type="radio" name="buyer" value={b} checked={c.buyer === b} onChange={() => setC((v) => ({ ...v, buyer: b }))} className="sr-only" />
+                    {b === "business" ? "Business" : "Personal"}
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+            {isBusiness && (
+              <>
+                <Field id="business" label="Company name *" error={errors.business}>
+                  <input id="business" autoComplete="organization" className="field" value={c.business ?? ""} onChange={update("business")} aria-invalid={!!errors.business} aria-describedby={errors.business ? "business-err" : undefined} />
+                </Field>
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <Field id="businessType" label="Type of business">
+                    <select id="businessType" className="field" value={c.businessType ?? ""} onChange={update("businessType")}>
+                      <option value="">Choose one</option>
+                      {BUSINESS_TYPES.map((o) => <option key={o}>{o}</option>)}
+                    </select>
+                  </Field>
+                  <Field id="frequency" label="How often you order">
+                    <select id="frequency" className="field" value={c.frequency ?? ""} onChange={update("frequency")}>
+                      <option value="">Choose one</option>
+                      {FREQUENCIES.map((o) => <option key={o}>{o}</option>)}
+                    </select>
+                  </Field>
+                </div>
+              </>
+            )}
+            <Field id="name" label={isBusiness ? "Contact person *" : "Your name *"} error={errors.name}>
               <input id="name" autoComplete="name" className="field" value={c.name ?? ""} onChange={update("name")} aria-invalid={!!errors.name} aria-describedby={errors.name ? "name-err" : undefined} />
-            </Field>
-            <Field id="business" label="Business / company (optional)">
-              <input id="business" autoComplete="organization" className="field" value={c.business ?? ""} onChange={update("business")} />
             </Field>
             <div className="grid gap-4 sm:grid-cols-2">
               <Field id="phone" label="Contact number *" error={errors.phone}>
@@ -147,7 +187,7 @@ export function QuoteView() {
             </Field>
           </div>
           <button type="submit" className="btn-primary mt-6 w-full" disabled={status.kind === "sending"}>
-            {status.kind === "sending" ? "Sending…" : `Send Quote Request${items.length ? ` (${items.length} items)` : ""}`}
+            {status.kind === "sending" ? "Sending…" : `${siteConfig.formEndpoint ? "Send" : "Prepare"} quote request${items.length ? ` (${items.length} ${items.length === 1 ? "item" : "items"})` : ""}`}
           </button>
           <div role="status" aria-live="polite" className="min-h-6">
             {status.msg && (
@@ -160,6 +200,31 @@ export function QuoteView() {
         </form>
       </section>
     </div>
+  );
+}
+
+/** Ways to send the message. Viber and Messenger also copy it, in case the app opens without the text. */
+function SendOptions({ message }: { message: string }) {
+  const [note, setNote] = useState("");
+  const copy = async (ok: string) => {
+    try {
+      await navigator.clipboard.writeText(message);
+      setNote(ok);
+    } catch {
+      setNote(`Couldn't copy your list. You can call or text us at ${siteConfig.contact.mobile}.`);
+    }
+  };
+  return (
+    <>
+      <div className="mt-4 grid grid-cols-2 gap-2">
+        <a href={viberChatLink(message)} onClick={() => copy(`List copied. Paste it in Viber if the chat is empty. No Viber here? Message ${siteConfig.contact.mobile} from your phone.`)} className="btn bg-[#7360F2] !px-3 text-white hover:bg-[#6450e6]"><IconViber className="h-5 w-5" /> Viber</a>
+        <a href={siteConfig.messaging.messenger} target="_blank" rel="noopener noreferrer" onClick={() => copy("List copied. Paste it in the Messenger chat.")} className="btn bg-[#0A7CFF] !px-3 text-white hover:bg-[#0a6fe6]"><IconMessenger className="h-5 w-5 shrink-0" /> Messenger</a>
+        <a href={gmailLink(message)} target="_blank" rel="noopener noreferrer" className="btn-secondary !px-3"><IconMail className="h-5 w-5" /> Gmail</a>
+        <a href={mailtoLink(message)} className="btn-secondary !px-3"><IconMail className="h-5 w-5" /> Email app</a>
+      </div>
+      <button type="button" onClick={() => copy("List copied. Paste it in any chat or email.")} className="mt-2 min-h-10 text-sm font-semibold text-moss hover:text-forest">Copy list as text</button>
+      <p role="status" className="text-sm text-moss">{note}</p>
+    </>
   );
 }
 

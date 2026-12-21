@@ -11,8 +11,12 @@ export type QuoteItem = {
 };
 
 export type Customer = {
+  /** Business is the default: most of our buyers are companies. */
+  buyer?: "business" | "personal";
   name?: string;
   business?: string;
+  businessType?: string;
+  frequency?: string;
   phone?: string;
   email?: string;
   location?: string;
@@ -31,10 +35,13 @@ export function buildQuoteMessage(items: QuoteItem[], c: Customer = {}) {
     const opts = [it.size, it.color].filter(Boolean).join(", ");
     lines.push(`${i + 1}. ${it.name}${opts ? ` (${opts})` : ""} — ${it.qty} ${it.unit}${it.qty > 1 && !/s$/.test(it.unit) ? "s" : ""}`);
   });
+  const isBusiness = c.buyer !== "personal";
   const info = [
-    c.name && `Name: ${c.name}`,
-    c.business && `Business: ${c.business}`,
-    c.phone && `Contact: ${c.phone}`,
+    isBusiness && c.business && `Company: ${c.business}`,
+    isBusiness && c.businessType && `Type of business: ${c.businessType}`,
+    isBusiness && c.frequency && `Order schedule: ${c.frequency}`,
+    c.name && `${isBusiness && c.business ? "Contact person" : "Name"}: ${c.name}`,
+    c.phone && `Contact number: ${c.phone}`,
     c.email && `Email: ${c.email}`,
     c.location && `Delivery area: ${c.location}`,
   ].filter(Boolean) as string[];
@@ -53,6 +60,16 @@ export function buildQuoteMessage(items: QuoteItem[], c: Customer = {}) {
 
 export function mailtoLink(body: string, subject = `Quote request — ${siteConfig.name}`) {
   return `mailto:${siteConfig.formRecipientEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+/** Gmail in the browser: works on computers with no email app set up. */
+export function gmailLink(body: string, subject = `Quote request — ${siteConfig.name}`) {
+  return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(siteConfig.formRecipientEmail)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+/** Opens a Viber chat with Klynstar, with the text as a draft where Viber supports it. */
+export function viberChatLink(body: string) {
+  return `${siteConfig.messaging.viber}&draft=${encodeURIComponent(body)}`;
 }
 
 /** Viber forward link — opens Viber with the text ready to send. */

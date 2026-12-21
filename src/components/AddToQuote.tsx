@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import type { Product } from "@/lib/products";
 import { useQuote } from "./QuoteProvider";
+import { QuoteButton } from "./QuoteButton";
 import { IconCheck, IconMinus, IconPlus } from "./Icons";
 
 /** Compact button used on product cards. */
@@ -87,9 +87,9 @@ export function AddToQuotePanel({ product, onAdded }: { product: Product; onAdde
           <IconPlus /> Add to Quote List
         </button>
         {added && !onAdded && (
-          <Link href="/#quote" className="btn-sage flex-1">
+          <QuoteButton className="btn-sage flex-1">
             <IconCheck /> Added — view list
-          </Link>
+          </QuoteButton>
         )}
       </div>
       <p role="status" className="sr-only">{added ? `${product.name} added to quote list` : ""}</p>

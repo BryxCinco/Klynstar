@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/siteConfig";
 import testimonials from "../../data/testimonials.json";
 import faqs from "../../data/faq.json";
 import { CatalogBrowser } from "@/components/CatalogBrowser";
-import { QuoteView } from "@/components/QuoteView";
+import { QuoteButton } from "@/components/QuoteButton";
 import {
   IconArrow, IconBed, IconBuilding, IconChat, IconClock, IconCross, IconHome, IconList,
   IconMail, IconPhone, IconPin, IconPlus, IconShield, IconStore, IconTag, IconTruck, IconUtensils, IconViber, IconMessenger,
@@ -78,7 +78,7 @@ export default function Home() {
           </p>
           <div className="hero-in mt-9 grid gap-3 [animation-delay:240ms] sm:flex">
             <a href="#products" className="btn-light !min-h-13 !px-7">Browse products <IconArrow className="h-5 w-5" /></a>
-            <a href="#quote" className="btn-ghost-dark !min-h-13 !px-7"><IconList className="h-5 w-5" /> Request a quote</a>
+            <QuoteButton className="btn-ghost-dark !min-h-13 !px-7"><IconList className="h-5 w-5" /> Request a quote</QuoteButton>
           </div>
 
           <ul className="mt-14 grid grid-cols-2 border-t border-white/15 lg:grid-cols-4">
@@ -205,7 +205,7 @@ export default function Home() {
             ))}
           </ol>
           <div className="mt-14 grid gap-3 sm:flex">
-            <a href="#quote" className="btn-light"><IconList className="h-5 w-5" /> Open quote list</a>
+            <QuoteButton className="btn-light"><IconList className="h-5 w-5" /> Open quote list</QuoteButton>
             <a href={siteConfig.messaging.viber} className="btn-ghost-dark"><IconViber className="h-5 w-5" /> Viber</a>
             <a href={siteConfig.messaging.messenger} target="_blank" rel="noopener noreferrer" className="btn-ghost-dark"><IconMessenger className="h-5 w-5" /> Messenger</a>
           </div>
@@ -259,7 +259,10 @@ export default function Home() {
       {/* ───────── QUOTE + CONTACT ───────── */}
       <section id="quote" className="container-k scroll-mt-20 py-24 sm:py-32" aria-labelledby="quote-h">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
-          <div id="quote-h"><SectionHead title="Request a quote" sub="This isn't a checkout, and nothing is paid here. Send your list and we'll reply with your quotation, stock and delivery schedule." /></div>
+          <div>
+            <div id="quote-h"><SectionHead title="Request a quote" sub="This isn't a checkout, and nothing is paid here. Send your list and we'll reply with your quotation, stock and delivery schedule." /></div>
+            <QuoteButton className="btn-primary mt-8 !min-h-13 !px-7"><IconList className="h-5 w-5" /> Open quote list</QuoteButton>
+          </div>
           <ul className="grid gap-4 text-[15px] sm:grid-cols-3 lg:max-w-xl lg:grid-cols-1">
             <li className="flex items-start gap-3">
               <IconPhone className="mt-0.5 h-5 w-5 shrink-0 text-moss" />
@@ -274,9 +277,6 @@ export default function Home() {
               <span className="text-muted">{siteConfig.hours.slice(0, 2).map((h) => <span key={h.days} className="block"><span className="font-semibold text-ink">{h.days}</span> {h.time}</span>)}</span>
             </li>
           </ul>
-        </div>
-        <div className="mt-12">
-          <QuoteView />
         </div>
       </section>
     </>

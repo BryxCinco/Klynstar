@@ -12,6 +12,9 @@ type Ctx = {
   remove: (key: string) => void;
   clear: () => void;
   has: (id: string) => boolean;
+  isOpen: boolean;
+  openList: () => void;
+  closeList: () => void;
 };
 
 const QuoteContext = createContext<Ctx | null>(null);
@@ -20,6 +23,7 @@ const STORAGE_KEY = "klynstar-quote-v1";
 export function QuoteProvider({ children }: { children: React.ReactNode }) {
   const [items, setItems] = useState<QuoteItem[]>([]);
   const [ready, setReady] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
     try {
@@ -48,6 +52,8 @@ export function QuoteProvider({ children }: { children: React.ReactNode }) {
   }, []);
   const remove = useCallback((key: string) => setItems((prev) => prev.filter((p) => p.key !== key)), []);
   const clear = useCallback(() => setItems([]), []);
+  const openList = useCallback(() => setIsOpen(true), []);
+  const closeList = useCallback(() => setIsOpen(false), []);
 
   const value = useMemo<Ctx>(
     () => ({
@@ -59,8 +65,11 @@ export function QuoteProvider({ children }: { children: React.ReactNode }) {
       remove,
       clear,
       has: (id) => items.some((i) => i.id === id),
+      isOpen,
+      openList,
+      closeList,
     }),
-    [items, ready, add, setQty, remove, clear],
+    [items, ready, add, setQty, remove, clear, isOpen, openList, closeList],
   );
 
   return <QuoteContext.Provider value={value}>{children}</QuoteContext.Provider>;

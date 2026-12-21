@@ -10,7 +10,7 @@ import { IconClose, IconList, IconMenu, IconPhone } from "./Icons";
 
 export function Header() {
   const pathname = usePathname();
-  const { count, ready } = useQuote();
+  const { count, ready, openList } = useQuote();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -74,11 +74,12 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <Link
-              href="/#quote"
-              onClick={() => setOpen(false)}
+            <button
+              type="button"
+              onClick={() => { setOpen(false); openList(); }}
+              aria-haspopup="dialog"
               className={`${overHero ? "btn-light" : "btn-primary"} relative !min-h-11 !px-4 sm:!px-5`}
-              aria-label={`Quote list, ${count} items`}
+              aria-label={`Quote list, ${count} ${count === 1 ? "item" : "items"}`}
             >
               <IconList className="h-5 w-5" />
               <span className="hidden sm:inline">Quote list</span>
@@ -87,7 +88,7 @@ export function Header() {
                   {count}
                 </span>
               )}
-            </Link>
+            </button>
             <button
               type="button"
               className={`grid h-11 w-11 place-items-center rounded-full lg:hidden ${overHero ? "text-white hover:bg-white/10" : "text-ink hover:bg-cream"}`}

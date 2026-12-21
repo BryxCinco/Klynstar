@@ -1,11 +1,11 @@
 "use client";
 
-import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { categories, products, type Product } from "@/lib/products";
 import { ProductDialog } from "./ProductDialog";
 import { ProductCard } from "./ProductCard";
+import { QuoteButton } from "./QuoteButton";
 import { IconClose, IconSearch } from "./Icons";
 
 const PAGE = 12;
@@ -121,7 +121,7 @@ export function CatalogBrowser() {
         <div className="mt-6 rounded-[var(--radius-card)] border border-dashed border-line bg-white p-10 text-center">
           <p className="font-display text-2xl font-semibold tracking-[-0.03em] text-ink">Wala pa sa catalog?</p>
           <p className="mx-auto mt-2 max-w-sm text-muted">We can source most janitorial items. Send us a message with what you need and we&apos;ll quote it.</p>
-          <Link href="/#quote" className="btn-primary mt-6">Ask for this item</Link>
+          <QuoteButton className="btn-primary mt-6">Ask for this item</QuoteButton>
         </div>
       )}
     </div>
